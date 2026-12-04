@@ -9,7 +9,7 @@ prompt versioned, every change approved before it reaches final results.
 
 - [x] M0: Foundation (monorepo, CI, pipeline spec, DAG, hashing, planner, Engine interface)
 - [x] M1: Pipeline MVP (web: import, canvas, SQL and transform steps, data preview, OPFS projects)
-- [ ] M2: Lineage
+- [x] M2: Lineage (column lineage through SQL, transforms, CTEs, joins, unions; lineage graph in the web app)
 - [ ] M3: LLM steps
 - [ ] M4: Governance
 - [ ] M5: CLI
