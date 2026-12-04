@@ -100,7 +100,7 @@ export function mockFetch(
       return {
         ok: false,
         status: o.status,
-        headers: { get: () => null },
+        headers: { get: (h: string) => (h.toLowerCase() === 'retry-after' ? '0' : null) },
         text: async () => o.body ?? '{}',
       };
     }
