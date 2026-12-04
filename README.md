@@ -11,7 +11,7 @@ prompt versioned, every change approved before it reaches final results.
 - [x] M1: Pipeline MVP (web: import, canvas, SQL and transform steps, data preview, OPFS projects)
 - [x] M2: Lineage (column lineage through SQL, transforms, CTEs, joins, unions; lineage graph in the web app)
 - [x] M3: LLM steps (providers, structured output, row cache, retries, preview, call log)
-- [ ] M4: Governance
+- [x] M4: Governance (PII masking, budgets, model allowlist, row limits, custom policies, approvals, audit reports)
 - [ ] M5: CLI
 - [ ] M6: Launch polish
 

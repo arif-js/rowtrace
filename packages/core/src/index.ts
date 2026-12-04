@@ -84,3 +84,5 @@ export {
   exportFileSql,
 } from './util/sql.js';
 export { sha256 as sha256Hex, Sha256 } from './util/sha256.js';
+/** Re-exported so plugins build config schemas with the same zod instance as core. */
+export { z } from 'zod';

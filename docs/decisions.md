@@ -36,3 +36,12 @@ Short notes on choices made where the spec left room. Newest last.
 10. **The demo project is bundled into the app** through a small Vite plugin that inlines
     `examples/support-tickets` (including its pre-run call log and cache) as a lazily loaded
     module, so the hosted copy needs no fetches beyond its own static files.
+11. **Policy stops mark the run `blocked`.** When a policy stops a run (before an LLM step or
+    mid run, e.g. the budget), the run status is `blocked` with the reason, not `failed`. `failed`
+    is kept for errors and for final checks that reject a finished run.
+12. **Blocked rows are logged with PII masked.** A row a policy blocks is never sent, but its
+    prompt is still logged so reviewers can see why. That logged prompt always has emails, phone
+    numbers and card numbers masked, whatever the `pii` setting, so a block never writes personal
+    data into the call log.
+13. **`z` is re-exported from `@rowtrace/core`.** Plugins define config schemas with the same zod
+    instance core uses, so there is no version mismatch between a plugin and the registry.
