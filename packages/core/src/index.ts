@@ -9,6 +9,7 @@ export {
 } from './spec/validate.js';
 export { parsePipeline, serializePipeline, parseYamlDocument } from './spec/yaml.js';
 export { extractPlaceholders, renderTemplate, unknownPlaceholders } from './spec/template.js';
+export { checkPipelineColumns } from './spec/columns.js';
 // Graph, hashing, planning
 export * from './graph/index.js';
 export * from './hash/index.js';

@@ -12,7 +12,7 @@ prompt versioned, every change approved before it reaches final results.
 - [x] M2: Lineage (column lineage through SQL, transforms, CTEs, joins, unions; lineage graph in the web app)
 - [x] M3: LLM steps (providers, structured output, row cache, retries, preview, call log)
 - [x] M4: Governance (PII masking, budgets, model allowlist, row limits, custom policies, approvals, audit reports)
-- [ ] M5: CLI
+- [x] M5: CLI (validate, plan, run, approve, report; same engine and outputs as the web app)
 - [ ] M6: Launch polish
 
 ## License

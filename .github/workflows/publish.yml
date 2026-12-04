@@ -29,6 +29,9 @@ jobs:
         run: pnpm --filter @rowtrace/core publish --access public --no-git-checks --provenance
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+      - name: Bundle core into the CLI (when @rowtrace/core is not published)
+        if: ${{ vars.ROWTRACE_PUBLISH_CORE == 'false' }}
+        run: node packages/cli/scripts/bundle-standalone.mjs
       - name: Publish rowtrace (CLI)
         run: pnpm --filter rowtrace publish --access public --no-git-checks --provenance
         env:

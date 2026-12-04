@@ -254,7 +254,7 @@ async function processRow(
     return {
       cells: {
         ...outputCells(step, parsed, cached.response_text),
-        [`${step.id}_status`]: 'cached',
+        [`${step.id}_status`]: 'ok',
       },
       status: 'cached',
       cost: 0,
