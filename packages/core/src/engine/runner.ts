@@ -296,6 +296,7 @@ export async function runPipeline(opts: RunOptions): Promise<RunOutcome> {
 
   const failed = new Set<string>();
   let aborted: string | null = null;
+  let policyBlocked = false;
   for (const id of toRun) {
     const node = graph.nodes.get(id)!;
     const step = node.step;
@@ -415,8 +416,13 @@ export async function runPipeline(opts: RunOptions): Promise<RunOutcome> {
       }
       emit({ type: 'step_finished', runId, stepId: id, status: 'error', error, durationMs });
       if (e instanceof RunAbortedError || opts.signal?.aborted) aborted = error;
+      if (e instanceof RunAbortedError && !opts.signal?.aborted) {
+        policyBlocked = true;
+        blockedReasons.push(`${displayId(id)}: ${error}`);
+      }
     }
   }
   if (opts.signal?.aborted) return finish('cancelled');
+  if (policyBlocked) return finish('blocked');
   return finish(failed.size ? 'failed' : 'ok');
 }

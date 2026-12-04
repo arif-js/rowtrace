@@ -1,4 +1,5 @@
-import { llmStepSchema, type LlmStep, type Pipeline } from '../spec/schema.js';
+import { llmStepSchema, piiKinds, type LlmStep, type Pipeline } from '../spec/schema.js';
+import { maskPii } from '../policy/pii.js';
 import type { ColumnInfo, Engine, Row } from '../engine/types.js';
 import type {
   StepRunContext,
@@ -272,7 +273,9 @@ async function processRow(
   if (check.blocked) {
     await services.recordCall({
       ...base,
-      prompt_text: check.prompt,
+      // The row was not sent. Its prompt is still logged for review, with any PII masked so
+      // blocked rows never put personal data into the call log.
+      prompt_text: maskPii(check.prompt, [...piiKinds]).text,
       pii_masked_count: check.maskedCount,
       response_text: null,
       parsed_json: null,
