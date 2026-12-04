@@ -16,6 +16,16 @@ import { RowtraceError } from '../util/errors.js';
 import { compileTransform, transformJoinInputs } from './transform-compile.js';
 import { sqlLineage } from '../lineage/sql.js';
 
+/** Parser level check that the query is a single SELECT. Skipped when the engine cannot parse SQL. */
+async function parserCheck(engine: import('../engine/types.js').Engine, sql: string) {
+  try {
+    await engine.serializeSql(sql);
+  } catch (e) {
+    if (e instanceof RowtraceError && e.code === 'engine.extension') return;
+    throw e;
+  }
+}
+
 export function inferFormat(path: string): FileFormat | undefined {
   const lower = path.toLowerCase();
   if (lower.endsWith('.csv') || lower.endsWith('.tsv') || lower.endsWith('.csv.gz')) return 'csv';
@@ -131,7 +141,7 @@ export const sqlStepType: StepTypeDefinition<z.infer<typeof sqlStepSchema>> = {
     const problem = checkSelectOnly(step.sql);
     if (problem) throw new RowtraceError(problem, 'sql.not_select');
     const sql = step.sql.trim().replace(/;\s*$/, '');
-    await ctx.engine.serializeSql(sql); // parser level check: only SELECT statements serialize
+    await parserCheck(ctx.engine, sql); // only SELECT statements serialize
     await ctx.engine.createTable(ctx.outputTable!, sql);
     return { rowCount: await ctx.engine.rowCount(ctx.outputTable!) };
   },
@@ -185,7 +195,7 @@ export const transformStepType: StepTypeDefinition<z.infer<typeof transformStepS
   async execute(ctx) {
     const step = ctx.step as TransformStep;
     const sql = compileTransform(step.inputs[0]!, step.ops);
-    await ctx.engine.serializeSql(sql);
+    await parserCheck(ctx.engine, sql);
     await ctx.engine.createTable(ctx.outputTable!, sql);
     return { rowCount: await ctx.engine.rowCount(ctx.outputTable!) };
   },

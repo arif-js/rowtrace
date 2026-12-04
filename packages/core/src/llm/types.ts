@@ -24,7 +24,7 @@ export interface LlmResponse {
 export interface ProviderContext {
   apiKey?: string;
   config: Record<string, unknown>;
-  fetch: RtFetch;
+  fetch: import('../util/fetch.js').RtFetch;
 }
 
 /** Thrown by providers for HTTP failures so retry logic can inspect the status. */

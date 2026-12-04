@@ -38,7 +38,7 @@ export interface RunOptions {
   writeArtifact(name: string, bytes: Uint8Array, format: FileFormat): Promise<string>;
   getApiKey(provider: string): string | undefined;
   getProviderConfig?(provider: string): Record<string, unknown>;
-  fetch?: RtFetch;
+  fetch?: import('../util/fetch.js').RtFetch;
   signal?: AbortSignal;
   onEvent?(event: RunEvent): void;
 }

@@ -1,0 +1,14 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2022", "DOM", "DOM.Iterable", "WebWorker.ImportScripts"],
+    "jsx": "react-jsx",
+    "types": ["vite/client"],
+    "noEmit": true,
+    "declaration": false,
+    "paths": {
+      "@rowtrace/core": ["../core/src/index.ts"]
+    }
+  },
+  "include": ["src", "vite.config.ts", "e2e", "playwright.config.ts", "demo-plugin.ts"]
+}

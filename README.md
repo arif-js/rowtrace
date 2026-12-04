@@ -8,7 +8,7 @@ prompt versioned, every change approved before it reaches final results.
 ## Milestones
 
 - [x] M0: Foundation (monorepo, CI, pipeline spec, DAG, hashing, planner, Engine interface)
-- [ ] M1: Pipeline MVP (web)
+- [x] M1: Pipeline MVP (web: import, canvas, SQL and transform steps, data preview, OPFS projects)
 - [ ] M2: Lineage
 - [ ] M3: LLM steps
 - [ ] M4: Governance

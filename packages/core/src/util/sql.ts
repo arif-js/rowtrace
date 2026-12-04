@@ -66,3 +66,71 @@ export function checkSelectOnly(sql: string): string | null {
   if (bad) return `Keyword ${bad[1]!.toUpperCase()} is not allowed in a query step`;
   return null;
 }
+
+/** SQL literal for a JS value. Objects and arrays become JSON text. */
+export function sqlLiteral(value: unknown): string {
+  if (value === null || value === undefined) return 'NULL';
+  if (typeof value === 'number') return Number.isFinite(value) ? String(value) : 'NULL';
+  if (typeof value === 'bigint') return value.toString();
+  if (typeof value === 'boolean') return value ? 'TRUE' : 'FALSE';
+  if (value instanceof Date) return quoteLiteral(value.toISOString());
+  if (typeof value === 'object')
+    return quoteLiteral(
+      JSON.stringify(value, (_k, v) => (typeof v === 'bigint' ? v.toString() : v)),
+    );
+  return quoteLiteral(String(value));
+}
+
+/** INSERT statements (chunked) for writing rows through plain SQL on any DuckDB binding. */
+export function insertSql(
+  table: string,
+  columns: { name: string; type: string }[],
+  rows: Record<string, unknown>[],
+  chunkSize = 500,
+): string[] {
+  const out: string[] = [];
+  const colList = columns.map((c) => quoteIdent(c.name)).join(', ');
+  for (let i = 0; i < rows.length; i += chunkSize) {
+    const values = rows
+      .slice(i, i + chunkSize)
+      .map(
+        (r) => `(${columns.map((c) => `CAST(${sqlLiteral(r[c.name])} AS ${c.type})`).join(', ')})`,
+      )
+      .join(',\n');
+    out.push(`INSERT INTO ${quoteIdent(table)} (${colList}) VALUES ${values}`);
+  }
+  return out;
+}
+
+export function createTableSql(table: string, columns: { name: string; type: string }[]): string {
+  return `CREATE OR REPLACE TABLE ${quoteIdent(table)} (${columns.map((c) => `${quoteIdent(c.name)} ${c.type}`).join(', ')})`;
+}
+
+/** SQL that reads a file with DuckDB's readers. `options` become named reader arguments. */
+export function readFileSql(
+  fileName: string,
+  format: 'csv' | 'parquet' | 'json',
+  options: Record<string, unknown> = {},
+): string {
+  const fn =
+    format === 'csv' ? 'read_csv' : format === 'parquet' ? 'read_parquet' : 'read_json_auto';
+  const extra = Object.entries(options)
+    .filter(([k]) => /^[a-z_]+$/.test(k))
+    .map(([k, v]) => `, ${k} = ${typeof v === 'string' ? quoteLiteral(v) : sqlLiteral(v)}`)
+    .join('');
+  return `SELECT * FROM ${fn}(${quoteLiteral(fileName)}${extra})`;
+}
+
+export function exportFileSql(
+  table: string,
+  fileName: string,
+  format: 'csv' | 'parquet' | 'json',
+): string {
+  const fmt =
+    format === 'csv'
+      ? '(FORMAT csv, HEADER true)'
+      : format === 'parquet'
+        ? '(FORMAT parquet)'
+        : '(FORMAT json, ARRAY true)';
+  return `COPY (SELECT * FROM ${quoteIdent(table)} ORDER BY rowid) TO ${quoteLiteral(fileName)} ${fmt}`;
+}

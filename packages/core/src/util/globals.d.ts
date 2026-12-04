@@ -19,23 +19,7 @@ declare class AbortController {
   readonly signal: AbortSignal;
   abort(reason?: unknown): void;
 }
-interface RtHeaders {
-  get(name: string): string | null;
-}
-interface RtResponse {
-  readonly ok: boolean;
-  readonly status: number;
-  readonly headers: RtHeaders;
-  text(): Promise<string>;
-}
-interface RtRequestInit {
-  method?: string;
-  headers?: Record<string, string>;
-  body?: string;
-  signal?: AbortSignal;
-}
-type RtFetch = (url: string, init?: RtRequestInit) => Promise<RtResponse>;
-declare const fetch: RtFetch | undefined;
+declare const fetch: import('./fetch.js').RtFetch | undefined;
 declare function setTimeout(handler: () => void, ms?: number): unknown;
 declare function clearTimeout(id: unknown): void;
 declare const console: { warn(...args: unknown[]): void; error(...args: unknown[]): void };

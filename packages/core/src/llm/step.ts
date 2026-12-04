@@ -298,6 +298,14 @@ async function processRow(
     };
   }
 
+  const provider = services.registry.getProvider(step.provider)!;
+  if (provider.requiresApiKey && !services.getApiKey(step.provider)) {
+    // Checked lazily: a fully cached step runs without a key.
+    throw new RowtraceError(
+      `no API key for ${provider.label}; add one in Settings (web) or set the environment variable (CLI)`,
+      'llm.no_key',
+    );
+  }
   const prompt = check.prompt;
   let totalIn = 0;
   let totalOut = 0;
@@ -343,7 +351,6 @@ async function processRow(
       break;
     }
   }
-  const provider = services.registry.getProvider(step.provider)!;
   const usage = { input_tokens: totalIn, output_tokens: totalOut };
   const cost =
     totalIn + totalOut === 0
@@ -405,12 +412,6 @@ export async function executeLlmStep(ctx: StepRunContext): Promise<StepResult> {
   const services = ctx.services;
   const provider = services.registry.getProvider(step.provider);
   if (!provider) throw new RowtraceError(`unknown provider "${step.provider}"`, 'llm.provider');
-  if (provider.requiresApiKey && !services.getApiKey(step.provider)) {
-    throw new RowtraceError(
-      `no API key for ${provider.label}; add one in Settings (web) or set the environment variable (CLI)`,
-      'llm.no_key',
-    );
-  }
   const input = step.inputs[0]!;
   const inputTable = ctx.inputTables[input]!;
   const inputSchema = await ctx.engine.getSchema(inputTable);
