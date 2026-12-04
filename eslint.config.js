@@ -42,7 +42,14 @@ export default tseslint.config(
     rules: { ...reactHooks.configs.recommended.rules },
   },
   {
-    files: ['packages/cli/**/*.ts', '**/*.config.{js,ts}', 'scripts/**'],
+    files: [
+      'packages/cli/**/*.ts',
+      '**/*.config.{js,ts}',
+      '**/scripts/**',
+      'packages/web/demo-plugin.ts',
+      'packages/web/e2e/**',
+      'examples/**/*.mjs',
+    ],
     languageOptions: { globals: { ...globals.node } },
   },
 );

@@ -71,5 +71,16 @@ export * from './audit/report.js';
 export * from './plugins/index.js';
 // Utilities
 export { RowtraceError, errorMessage } from './util/errors.js';
-export { quoteIdent, quoteLiteral, checkSelectOnly, IDENTIFIER_RE } from './util/sql.js';
+export type { RtFetch, RtResponse, RtRequestInit } from './util/fetch.js';
+export {
+  quoteIdent,
+  quoteLiteral,
+  checkSelectOnly,
+  IDENTIFIER_RE,
+  sqlLiteral,
+  insertSql,
+  createTableSql,
+  readFileSql,
+  exportFileSql,
+} from './util/sql.js';
 export { sha256 as sha256Hex, Sha256 } from './util/sha256.js';

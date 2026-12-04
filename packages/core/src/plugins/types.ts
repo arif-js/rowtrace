@@ -53,7 +53,7 @@ export interface StepServices {
   recordCall(record: CallRecord): Promise<void>;
   getApiKey(provider: string): string | undefined;
   getProviderConfig(provider: string): Record<string, unknown>;
-  fetch?: RtFetch;
+  fetch?: import('../util/fetch.js').RtFetch;
   sampleSize: number;
   stepSignature?: string;
   /** Shared spend tracker across the run (USD). */

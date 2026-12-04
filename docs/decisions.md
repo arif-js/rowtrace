@@ -19,3 +19,20 @@ Short notes on choices made where the spec left room. Newest last.
 6. **Run state lives in plain files** (`state.json`, `calls.jsonl`, `runs.jsonl`, `cache.jsonl`,
    `approvals/`) behind a `FileAdapter`. The web app stores them in OPFS (IndexedDB fallback); the
    CLI in `.rowtrace/`. The same `FileProjectStore` code runs in both.
+7. **DuckDB extensions are self-hosted at build time.** DuckDB WASM loads `json` and `parquet`
+   as extensions. `pnpm build` downloads them into the static output
+   (`duckdb-extensions/<version>/`) so a deployed copy needs no third party at runtime. If the
+   download fails the app falls back to DuckDB's default extension repository; if that is
+   unreachable too, CSV still works and the app says which features are unavailable. Automatic
+   extension loading is switched off after startup because a failed automatic load can leave the
+   database unusable.
+8. **The API key is checked lazily.** A missing key fails at the first row that actually needs a
+   call, not before the run. Fully cached runs (such as the demo project) therefore work without
+   any key.
+9. **Preview results are cached like full results.** A preview on 25 rows writes those rows to the
+   row cache under the step signature. After approval the signature is unchanged, so the full run
+   only calls rows that were not previewed. Preview outputs themselves live in
+   `_rowtrace_preview_<output>` tables that no step reads and exports refuse.
+10. **The demo project is bundled into the app** through a small Vite plugin that inlines
+    `examples/support-tickets` (including its pre-run call log and cache) as a lazily loaded
+    module, so the hosted copy needs no fetches beyond its own static files.
