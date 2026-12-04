@@ -45,3 +45,17 @@ Short notes on choices made where the spec left room. Newest last.
     data into the call log.
 13. **`z` is re-exported from `@rowtrace/core`.** Plugins define config schemas with the same zod
     instance core uses, so there is no version mismatch between a plugin and the registry.
+14. **The CLI keeps results in `.rowtrace/tables.duckdb`.** A persistent DuckDB file means a second
+    `rowtrace run` finds fresh steps fresh instead of recomputing everything. Deleting it is always
+    safe: steps become stale and LLM rows come back from the row cache.
+15. **`rowtrace approve` edits pipeline.yaml in place** through the YAML document model, so
+    comments and formatting survive. The new file is parsed and the approval verified before it is
+    written.
+16. **`<step>_status` reports the row outcome.** A row answered from the cache has status `ok` in
+    the output table (the call log still records `cached`), so a rerun from cache produces
+    byte-identical outputs.
+17. **`rowtrace validate` checks columns against the data** by default, using zero-row queries.
+    This is how unknown `{{placeholders}}` are caught before a run; `--no-data` skips it.
+18. **Standalone CLI package.** If the `@rowtrace` npm scope is not available, the publish
+    workflow bundles core into the `rowtrace` package with esbuild
+    (`ROWTRACE_PUBLISH_CORE=false`).
