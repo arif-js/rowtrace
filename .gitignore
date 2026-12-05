@@ -1,0 +1,15 @@
+node_modules
+dist
+coverage
+.rowtrace/
+# The bundled demo ships its pre-run state so it opens with a finished run and no API key.
+!examples/support-tickets/.rowtrace/
+!examples/support-tickets/.rowtrace/**
+*.log
+.DS_Store
+test-results
+playwright-report
+.env
+.env.*
+**/public/duckdb-extensions/
+.commandcode/

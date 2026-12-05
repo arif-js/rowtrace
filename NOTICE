@@ -1,0 +1,15 @@
+rowtrace
+Copyright 2026 Arif
+
+This product includes software developed by third parties, redistributed as described below.
+
+DuckDB and DuckDB-WASM
+  The web app bundles DuckDB compiled to WebAssembly (@duckdb/duckdb-wasm) and serves the DuckDB
+  `json` and `parquet` extensions (downloaded from extensions.duckdb.org at build time). The
+  `rowtrace` CLI uses DuckDB for Node (@duckdb/node-api). DuckDB is licensed under the MIT
+  License. Copyright the DuckDB Foundation and contributors.
+  https://github.com/duckdb/duckdb/blob/main/LICENSE
+  https://github.com/duckdb/duckdb-wasm
+
+Other runtime dependencies (including React, Apache Arrow, and the open source libraries listed
+in each package's package.json) carry their own licenses; see those packages for the full texts.

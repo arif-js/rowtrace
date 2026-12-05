@@ -1,0 +1,55 @@
+{
+  "name": "rowtrace",
+  "version": "0.1.0",
+  "description": "Local-first data pipelines with governed LLM steps: every call logged, prompts versioned, changes approved.",
+  "keywords": [
+    "data-pipeline",
+    "llm",
+    "governance",
+    "duckdb",
+    "lineage",
+    "audit",
+    "pii",
+    "local-first",
+    "cli"
+  ],
+  "homepage": "https://github.com/arif-js/rowtrace#readme",
+  "bugs": {
+    "url": "https://github.com/arif-js/rowtrace/issues"
+  },
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arif-js/rowtrace.git",
+    "directory": "packages/cli"
+  },
+  "type": "module",
+  "bin": {
+    "rowtrace": "dist/bin.js"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@duckdb/node-api": "1.4.5-r.1",
+    "@rowtrace/core": "workspace:*",
+    "commander": "^12.1.0",
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "esbuild": "^0.25.12",
+    "typescript": "~5.9.3",
+    "vitest": "^4.1.12"
+  }
+}

@@ -1,0 +1,47 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm lint
+      - run: pnpm format:check
+      - run: pnpm build
+      - run: pnpm typecheck
+      - run: pnpm test
+      # Verify the built CLI is runnable: shebang, ESM output and bin wiring, not just the source.
+      - name: Smoke test the built CLI
+        run: |
+          node packages/cli/dist/bin.js --version
+          node packages/cli/dist/bin.js validate examples/support-tickets/pipeline.yaml
+          node packages/cli/dist/bin.js plan examples/support-tickets/pipeline.yaml
+
+  e2e:
+    runs-on: ubuntu-latest
+    needs: test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm --filter @rowtrace/web exec playwright install --with-deps chromium
+      - run: pnpm --filter @rowtrace/web build
+      - run: pnpm --filter @rowtrace/web e2e
