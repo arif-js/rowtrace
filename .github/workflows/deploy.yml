@@ -30,7 +30,7 @@ jobs:
         env:
           # Served from https://<owner>.github.io/<repo>/
           ROWTRACE_BASE: /${{ github.event.repository.name }}/
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: packages/web/dist
   deploy:
