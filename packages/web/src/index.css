@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+}
+body {
+  font-size: 13px;
+  background: #f6f5f2;
+  color: #1c1b19;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Keyboard focus is always visible, even on buttons that reset their outline. */
+:focus-visible {
+  outline: 2px solid #3459d1;
+  outline-offset: 2px;
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex h-8 items-center gap-1.5 rounded-lg border border-line bg-white px-3 text-[13px] font-medium text-ink hover:bg-paper disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-primary {
+    @apply border-cobalt-dark bg-cobalt text-white shadow-[0_1px_2px_rgba(52,89,209,.25)] hover:bg-cobalt-dark;
+  }
+  .btn-danger {
+    @apply text-muted hover:border-[#E9C2B9] hover:bg-white hover:text-bad;
+  }
+  .btn-ghost {
+    @apply border-transparent bg-transparent shadow-none hover:bg-paper;
+  }
+  .btn-icon {
+    @apply w-8 justify-center px-0;
+  }
+  .input {
+    @apply h-8 w-full rounded-lg border border-line bg-white px-2.5 text-[13px] text-ink placeholder:text-faint focus:border-cobalt focus:outline-none focus:ring-2 focus:ring-cobalt/15;
+  }
+  textarea.input {
+    @apply h-auto py-1.5;
+  }
+  .label {
+    @apply mb-1.5 block text-[12px] font-medium text-ink;
+  }
+  .panel-title {
+    @apply text-[11px] font-medium text-muted;
+  }
+  .badge {
+    @apply inline-flex items-center gap-1 rounded-full px-2 py-px text-[11px] font-medium;
+  }
+  .tab {
+    @apply rounded-md px-2.5 py-1 text-[12px] font-medium text-muted hover:text-ink;
+  }
+  .tab-active {
+    @apply bg-white text-ink shadow-[0_1px_2px_rgba(28,27,25,.08)];
+  }
+  .tablist {
+    @apply flex gap-0.5 rounded-lg bg-paper p-[3px];
+  }
+  .kbd {
+    @apply rounded border border-line bg-paper px-1 font-mono text-[10px] text-muted;
+  }
+  .icon-tile {
+    @apply flex shrink-0 items-center justify-center rounded-md;
+  }
+}
+
+/* React Flow controls, restyled to the workspace look. */
+.react-flow__controls {
+  @apply overflow-hidden rounded-[10px] border border-line bg-white p-[3px] shadow-[0_1px_2px_rgba(28,27,25,.05)];
+}
+.react-flow__controls-button {
+  @apply h-7 w-7 rounded-[7px] border-0 bg-transparent text-muted hover:bg-paper;
+}
+.react-flow__controls-button svg {
+  fill: currentColor;
+  max-width: 11px;
+  max-height: 11px;
+}

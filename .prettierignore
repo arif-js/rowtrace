@@ -1,0 +1,9 @@
+dist
+coverage
+pnpm-lock.yaml
+examples/**/*.csv
+examples/**/*.jsonl
+examples/support-tickets/pipeline.yaml
+examples/support-tickets/.rowtrace
+examples/support-tickets/tables
+packages/web/public

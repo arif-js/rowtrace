@@ -1,0 +1,38 @@
+name: Publish to npm
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+          registry-url: https://registry.npmjs.org
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build
+      - run: pnpm test
+      # @rowtrace/core is published first so the CLI can depend on it. If the @rowtrace scope is
+      # not available, set ROWTRACE_PUBLISH_CORE=false: the CLI bundles core and is published alone.
+      - name: Publish @rowtrace/core
+        if: ${{ vars.ROWTRACE_PUBLISH_CORE != 'false' }}
+        run: pnpm --filter @rowtrace/core publish --access public --no-git-checks --provenance
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+      - name: Bundle core into the CLI (when @rowtrace/core is not published)
+        if: ${{ vars.ROWTRACE_PUBLISH_CORE == 'false' }}
+        run: node packages/cli/scripts/bundle-standalone.mjs
+      - name: Publish rowtrace (CLI)
+        run: pnpm --filter rowtrace publish --access public --no-git-checks --provenance
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}

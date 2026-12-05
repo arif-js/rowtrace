@@ -1,0 +1,64 @@
+version: 1
+name: support-ticket-triage
+description: Triage incoming support tickets. Clean, classify with an LLM, then summarise by category.
+datasets:
+  tickets_raw:
+    source: file
+    path: data/tickets.csv
+    format: csv
+    description: Synthetic support tickets with contact details.
+steps:
+  - id: clean
+    type: sql
+    description: Drop empty bodies and keep the columns the prompt needs.
+    inputs: [ tickets_raw ]
+    output: tickets_clean
+    sql: |
+      SELECT id, created_at, channel, subject, body, email
+      FROM tickets_raw
+      WHERE body IS NOT NULL AND length(body) > 10
+  - id: classify
+    type: llm
+    description: Classify each ticket and score its urgency.
+    inputs: [ tickets_clean ]
+    output: tickets_tagged
+    row_key: id
+    provider: anthropic
+    model: claude-haiku-4-5
+    params: { temperature: 0, max_tokens: 200 }
+    system: You are a support triage assistant. Return only the requested JSON.
+    prompt: |
+      Categorise this support ticket and rate its urgency from 1 (low) to 5 (urgent).
+      Subject: {{subject}}
+      Body: {{body}}
+      Customer: {{email}}
+    output_schema:
+      type: object
+      properties:
+        category: { type: string, enum: [ billing, bug, shipping, account, other ] }
+        urgency: { type: integer, minimum: 1, maximum: 5 }
+      required: [ category, urgency ]
+    batch_size: 10
+    approval:
+      status: approved
+      by: rowtrace demo
+      at: 2026-12-01T09:00:00Z
+      note: "Bundled demo prompt: reviewed on 500 synthetic tickets."
+      signature: sha256:7ee8cb67c572a28f1b4f0aa8d81678f8c198e0e3741a44f587f0526cfe286092
+  - id: summary
+    type: transform
+    description: Ticket count and average urgency per category.
+    inputs: [ tickets_tagged ]
+    output: category_summary
+    ops:
+      - group_by: [ category ]
+        aggregate:
+          tickets: { count: "*" }
+          avg_urgency: { avg: urgency }
+policies:
+  models_allowed: [ claude-haiku-4-5 ]
+  pii: { mode: mask, detect: [ email, phone ] }
+  budget_usd_per_run: 2
+  max_rows_per_llm_step: 1000
+settings:
+  preview_sample_size: 25

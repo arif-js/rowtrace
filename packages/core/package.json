@@ -1,0 +1,51 @@
+{
+  "name": "@rowtrace/core",
+  "version": "0.1.0",
+  "description": "Governed, local-first data pipeline engine: spec, planner, steps, LLM providers, policies, approvals, lineage and audit.",
+  "keywords": [
+    "data-pipeline",
+    "llm",
+    "governance",
+    "duckdb",
+    "lineage",
+    "audit",
+    "pii",
+    "local-first"
+  ],
+  "homepage": "https://github.com/arif-js/rowtrace#readme",
+  "bugs": {
+    "url": "https://github.com/arif-js/rowtrace/issues"
+  },
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arif-js/rowtrace.git",
+    "directory": "packages/core"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "yaml": "^2.8.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "vitest": "^4.1.12"
+  }
+}

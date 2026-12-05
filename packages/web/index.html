@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f5f2" />
+    <meta
+      name="description"
+      content="Local first data pipelines with governed LLM steps. Runs entirely in your browser."
+    />
+    <meta property="og:title" content="rowtrace" />
+    <meta
+      property="og:description"
+      content="Data pipelines in your browser, with governed LLM steps: every call logged, every prompt versioned, every change approved."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary" />
+    <title>rowtrace</title>
+  </head>
+  <body class="bg-paper text-ink">
+    <div id="root"></div>
+    <noscript>
+      <div
+        style="
+          max-width: 40rem;
+          margin: 4rem auto;
+          padding: 0 1.5rem;
+          font-family: system-ui, sans-serif;
+        "
+      >
+        <h1>rowtrace needs JavaScript</h1>
+        <p>
+          rowtrace runs entirely in your browser using WebAssembly and Web Workers, so JavaScript
+          must be enabled. There is no server that can render it for you.
+        </p>
+      </div>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

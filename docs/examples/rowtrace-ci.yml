@@ -1,0 +1,38 @@
+# Example: run a rowtrace pipeline in GitHub Actions and keep the audit report.
+# Copy to .github/workflows/ in the repository that holds your pipeline.yaml.
+name: rowtrace pipeline
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths: ['pipeline/**']
+
+permissions:
+  contents: read
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      # Fails the job when pipeline.yaml or a column reference is wrong.
+      - run: npx --yes rowtrace validate pipeline/pipeline.yaml
+
+      # Shows what will run and the estimated LLM cost in the job log.
+      - run: npx --yes rowtrace plan pipeline/pipeline.yaml
+
+      # Exit code 2 when a policy blocks the run or an LLM step is not approved,
+      # so unapproved prompt changes cannot reach production outputs.
+      - run: npx --yes rowtrace run pipeline/pipeline.yaml --out rowtrace-out
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rowtrace-results
+          path: rowtrace-out/

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "steps": {
+    "@tickets_raw": {
+      "hash": "e4e7d09b4a79d908bd4ebe6d0bebc61bb773240deff93a8802c01f3623c9a98c",
+      "status": "done",
+      "runId": "run_20261204T095714_4f3fd0",
+      "finishedAt": "2026-12-04T09:57:14.281Z",
+      "rowCount": 500,
+      "table": "tickets_raw"
+    },
+    "clean": {
+      "hash": "086e6e4d56b03edba7237649663fa0dfabfb40c3957dc5962c56b912d83dea9e",
+      "status": "done",
+      "runId": "run_20261204T095714_4f3fd0",
+      "finishedAt": "2026-12-04T09:57:14.284Z",
+      "rowCount": 500,
+      "table": "tickets_clean"
+    },
+    "classify": {
+      "hash": "78705019e04b2f81053143c9a10e98e1eee7b2977b1ccdbf2d861bf3e251be5c",
+      "status": "done",
+      "runId": "run_20261204T095714_4f3fd0",
+      "finishedAt": "2026-12-04T09:57:14.384Z",
+      "rowCount": 500,
+      "signature": "sha256:7ee8cb67c572a28f1b4f0aa8d81678f8c198e0e3741a44f587f0526cfe286092",
+      "table": "tickets_tagged"
+    },
+    "summary": {
+      "hash": "b42d84382c5905909d50f40bc75b19b4e37fc07fa30c4da8cc7096ea67f4b0c8",
+      "status": "done",
+      "runId": "run_20261204T095714_4f3fd0",
+      "finishedAt": "2026-12-04T09:57:14.386Z",
+      "rowCount": 5,
+      "table": "category_summary"
+    }
+  }
+}
