@@ -1,38 +1,87 @@
 name: Publish to npm
 
+# Push a version tag (e.g. v0.1.0) or run manually via workflow_dispatch to verify,
+# publish @rowtrace/core and rowtrace to npm via OIDC Trusted Publishing, and create
+# the GitHub Release.
+#
+# Note: npm requires a package to exist on npmjs.com before Trusted Publisher can be
+# attached in package Settings. After the first initial publish, configure Trusted
+# Publisher on npmjs.com (owner: arif-js, repo: rowtrace, workflow: publish.yml) so
+# future releases need zero NPM_TOKEN secrets.
 on:
   push:
     tags: ['v*']
+  workflow_dispatch:
 
 permissions:
-  contents: read
-  id-token: write
+  contents: write # create GitHub Release
+  id-token: write # npm OIDC Trusted Publishing + provenance
 
 jobs:
   publish:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: pnpm/action-setup@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
-          node-version: 20
+          node-version: '24'
           cache: pnpm
           registry-url: https://registry.npmjs.org
+
+      - name: Upgrade npm for OIDC Trusted Publishing
+        run: npm install -g npm@^11.5.1 && npm --version
+
+      - name: Check version sync
+        id: meta
+        run: |
+          cli_version="$(node -p "require('./packages/cli/package.json').version")"
+          core_version="$(node -p "require('./packages/core/package.json').version")"
+          if [ "$cli_version" != "$core_version" ]; then
+            echo "::error::packages/cli ($cli_version) and packages/core ($core_version) versions must match."
+            exit 1
+          fi
+          if [ "${GITHUB_REF_TYPE}" = "tag" ] && [ "v${cli_version}" != "${GITHUB_REF_NAME}" ]; then
+            echo "::error::Tag ${GITHUB_REF_NAME} must match package version v${cli_version}."
+            exit 1
+          fi
+          echo "version=${cli_version}" >> "$GITHUB_OUTPUT"
+          echo "tag=v${cli_version}" >> "$GITHUB_OUTPUT"
+
       - run: pnpm install --frozen-lockfile
       - run: pnpm build
       - run: pnpm test
+
       # @rowtrace/core is published first so the CLI can depend on it. If the @rowtrace scope is
       # not available, set ROWTRACE_PUBLISH_CORE=false: the CLI bundles core and is published alone.
       - name: Publish @rowtrace/core
         if: ${{ vars.ROWTRACE_PUBLISH_CORE != 'false' }}
-        run: pnpm --filter @rowtrace/core publish --access public --no-git-checks --provenance
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: |
+          version="${{ steps.meta.outputs.version }}"
+          if npm view "@rowtrace/core@${version}" version >/dev/null 2>&1; then
+            echo "@rowtrace/core@${version} is already on npm; skipping."
+          else
+            pnpm --filter @rowtrace/core publish --access public --no-git-checks --provenance
+          fi
+
       - name: Bundle core into the CLI (when @rowtrace/core is not published)
         if: ${{ vars.ROWTRACE_PUBLISH_CORE == 'false' }}
         run: node packages/cli/scripts/bundle-standalone.mjs
+
       - name: Publish rowtrace (CLI)
-        run: pnpm --filter rowtrace publish --access public --no-git-checks --provenance
+        run: |
+          version="${{ steps.meta.outputs.version }}"
+          if npm view "rowtrace@${version}" version >/dev/null 2>&1; then
+            echo "rowtrace@${version} is already on npm; skipping."
+          else
+            pnpm --filter rowtrace publish --access public --no-git-checks --provenance
+          fi
+
+      - name: Create GitHub Release
         env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="${{ steps.meta.outputs.tag }}"
+          if ! gh release view "$tag" >/dev/null 2>&1; then
+            gh release create "$tag" --title "$tag" --generate-notes
+          fi
