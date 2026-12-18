@@ -61,7 +61,9 @@ jobs:
           if npm view "@rowtrace/core@${version}" version >/dev/null 2>&1; then
             echo "@rowtrace/core@${version} is already on npm; skipping."
           else
-            pnpm --filter @rowtrace/core publish --access public --no-git-checks --provenance
+            # pnpm packs (resolving workspace: versions); npm publishes, since npm does the OIDC exchange
+            mkdir -p /tmp/pack && pnpm --filter @rowtrace/core pack --pack-destination /tmp/pack
+            npm publish /tmp/pack/rowtrace-core-*.tgz --access public --provenance
           fi
 
       - name: Bundle core into the CLI (when @rowtrace/core is not published)
@@ -74,7 +76,8 @@ jobs:
           if npm view "rowtrace@${version}" version >/dev/null 2>&1; then
             echo "rowtrace@${version} is already on npm; skipping."
           else
-            pnpm --filter rowtrace publish --access public --no-git-checks --provenance
+            mkdir -p /tmp/pack && pnpm --filter rowtrace pack --pack-destination /tmp/pack
+            npm publish /tmp/pack/rowtrace-[0-9]*.tgz --access public --provenance
           fi
 
       - name: Create GitHub Release

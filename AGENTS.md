@@ -8,7 +8,7 @@ This is the single source of agent instructions for every tool. `CLAUDE.md` and 
 
 ## 1. What this is
 
-rowtrace runs local first data pipelines in the browser with governed LLM steps: every call is logged, every prompt is versioned, and every prompt change is approved before it reaches final results. The same `pipeline.yaml` runs in the browser and in the CLI. Apache-2.0. Web app on GitHub Pages (https://arif-js.github.io/rowtrace/), CLI not yet on npm. Stage: Live (Pre-release, 0.1.0). pnpm monorepo, Node 20+, pnpm 10.
+rowtrace runs local first data pipelines in the browser with governed LLM steps: every call is logged, every prompt is versioned, and every prompt change is approved before it reaches final results. The same `pipeline.yaml` runs in the browser and in the CLI. Apache-2.0. Web app on GitHub Pages (https://arif-js.github.io/rowtrace/), CLI on npm as `rowtrace`. Stage: Live (Pre-release, 0.1.0). pnpm monorepo, Node 20+, pnpm 10.
 
 ## 2. Source of truth docs
 
