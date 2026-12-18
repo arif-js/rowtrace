@@ -59,3 +59,10 @@ Short notes on choices made where the spec left room. Newest last.
 18. **Standalone CLI package.** If the `@rowtrace` npm scope is not available, the publish
     workflow bundles core into the `rowtrace` package with esbuild
     (`ROWTRACE_PUBLISH_CORE=false`).
+19. **The CLI runs pipeline SQL in a DuckDB sandbox.** Projects are shared, so their SQL is
+    untrusted. External access is off, readable directories are limited to the project folder
+    plus `ROWTRACE_ALLOWED_DIRS`, and the configuration is locked. This is simpler and stricter
+    than trying to vet SQL for file functions.
+20. **Plugins load only when named.** The CLI loads modules given with `--plugins` or
+    `ROWTRACE_PLUGINS`; the web app only plugins compiled into its build. A project file can never
+    cause code to be loaded, so opening someone else's project is safe.

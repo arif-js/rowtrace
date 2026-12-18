@@ -1,0 +1,501 @@
+id,customer,customer_email,subject,body,created_at
+1,Rosa Ito,rosa.ito25@example.net,Promo code not applied,The promo code from your newsletter was not applied at checkout for order #72641.,2026-04-07T20:56:00Z
+2,Greta Silva,greta.silva61@example.com,Feedback,We run a small cafe and would like to discuss stocking your products.,2026-09-14T23:21:00Z
+3,Uma Haddad,uma.haddad93@example.com,Feedback,"Just wanted to say the new design looks great, thanks to the team. Call me on +1 202 555 0123.",2026-08-20T23:49:00Z
+4,Tara Fischer,tara.fischer56@example.org,Unexpected charge,My invoice for order #75851 shows the wrong amount. I expected the discounted price.,2026-08-26T22:40:00Z
+5,Chloe Silva,chloe.silva80@example.com,Refund request,The promo code from your newsletter was not applied at checkout for order #45439.,2026-03-04T05:19:00Z
+6,Kemal Rossi,kemal.rossi36@example.org,Partnership inquiry,help,2026-04-29T11:36:00Z
+7,Nia Silva,nia.silva78@example.net,Package arrived damaged,The package arrived with the box crushed and the item inside is broken. This is urgent.,2026-06-22T08:29:00Z
+8,Uma Jensen,uma.jensen83@example.com,Do you ship abroad,What are the opening hours of your city centre store on holidays?,2026-10-19T03:30:00Z
+9,Zoe Larsen,zoe.larsen29@example.net,Two factor code not arriving,Please delete my account and all data associated with it. Call me on +1 617 555 0178.,2026-04-24T09:52:00Z
+10,Elif Silva,elif.silva20@example.com,Package arrived damaged,My parcel for order #32495 has not arrived after two weeks. Tracking has not moved.,2026-06-29T20:32:00Z
+11,Quinn Kowalski,quinn.kowalski58@example.net,Wrong item delivered,My parcel for order #78598 has not arrived after two weeks. Tracking has not moved. Please help asap.,2026-09-27T12:29:00Z
+12,Uma Fischer,uma.fischer38@example.org,Password reset email missing,I want to change the email address on my account to a new one. Call me on +1 415 555 0198.,2026-10-02T07:17:00Z
+13,Jon Jensen,jon.jensen27@example.net,App crashes on launch,The app crashes every time I open it since the last update. I already tried reinstalling.,2026-05-10T03:26:00Z
+14,Priya Larsen,priya.larsen59@example.org,Package arrived damaged,I need to change the delivery address for order #55177 before it ships. You can reach me at priya.larsen59@example.org. This is urgent.,2026-02-14T16:38:00Z
+15,Ana Moreau,ana.moreau38@example.com,Cannot log in,I cannot log into my account. It says my password is wrong but I just reset it.,2026-09-12T03:20:00Z
+16,Uma Kowalski,uma.kowalski84@example.org,Delete my account,Please delete my account and all data associated with it.,2026-03-31T16:57:00Z
+17,Dev Brooks,dev.brooks83@example.com,Do you ship abroad,Do you ship to Iceland and how long would delivery take? The card I used was 4111 1111 1111 1111. I need this fixed immediately.,2026-09-11T20:28:00Z
+18,Viktor Tanaka,viktor.tanaka73@example.org,Delivery address change,My parcel for order #48932 has not arrived after two weeks. Tracking has not moved. Call me on +1 415 555 0143.,2026-05-03T00:19:00Z
+19,Sven Novak,sven.novak21@example.net,Cannot upload photos,The app crashes every time I open it since the last update. I already tried reinstalling. Call me on +1 312 555 0127. This is urgent.,2026-10-01T09:08:00Z
+20,Wen Larsen,wen.larsen21@example.net,Tracking not updating,My parcel for order #53882 has not arrived after two weeks. Tracking has not moved. Call me on +1 312 555 0124. I need this fixed immediately.,2026-02-22T20:21:00Z
+21,Uma Brooks,uma.brooks19@example.org,Tracking not updating,My parcel for order #48596 has not arrived after two weeks. Tracking has not moved. You can reach me at uma.brooks19@example.org. This is urgent.,2026-03-03T17:59:00Z
+22,Viktor Okafor,viktor.okafor35@example.org,Unexpected charge,I was charged twice for order #86587 this month. Please refund the duplicate payment.,2026-02-23T12:43:00Z
+23,Priya Garcia,priya.garcia44@example.net,Two factor code not arriving,The two factor code SMS never arrives so I am locked out.,2026-04-11T14:01:00Z
+24,Mateo Diaz,mateo.diaz30@example.com,Store opening hours,help,2026-06-28T14:36:00Z
+25,Chloe Rossi,chloe.rossi95@example.com,Question about warranty,What are the opening hours of your city centre store on holidays?,2026-07-22T23:41:00Z
+26,Viktor Rossi,viktor.rossi61@example.com,Tracking not updating,Tracking for order #47062 has said label created for six days now. You can reach me at viktor.rossi61@example.com. Please help asap.,2026-05-16T13:08:00Z
+27,Uma Diaz,uma.diaz82@example.com,Password reset email missing,Please delete my account and all data associated with it.,2026-06-08T16:25:00Z
+28,Jon Kowalski,jon.kowalski60@example.com,Two factor code not arriving,"The password reset email never arrives, I checked spam as well. Call me on +1 202 555 0139. I need this fixed immediately.",2026-01-02T07:04:00Z
+29,Priya Fischer,priya.fischer83@example.com,Refund request,I was charged twice for order #10785 this month. Please refund the duplicate payment. Call me on +1 312 555 0176.,2026-04-13T05:14:00Z
+30,Ines Novak,ines.novak16@example.org,Refund request,The promo code from your newsletter was not applied at checkout for order #20422. Please help asap.,2026-03-07T19:07:00Z
+31,Quinn Moreau,quinn.moreau86@example.com,Two factor code not arriving,The two factor code SMS never arrives so I am locked out.,2026-03-27T07:15:00Z
+32,Hiro Garcia,hiro.garcia67@example.org,App crashes on launch,When I press the checkout button nothing happens. The page just sits there.,2026-06-02T15:04:00Z
+33,Chloe Eriksen,chloe.eriksen36@example.com,Charged twice,I was charged twice for order #19531 this month. Please refund the duplicate payment. Please help asap.,2026-01-16T22:57:00Z
+34,Mateo Brooks,mateo.brooks46@example.net,Do you ship abroad,Do you ship to Iceland and how long would delivery take? You can reach me at mateo.brooks46@example.net.,2026-03-20T00:53:00Z
+35,Ben Rossi,ben.rossi82@example.org,Partnership inquiry,Do you ship to Iceland and how long would delivery take?,2026-04-27T10:30:00Z
+36,Viktor Okafor,viktor.okafor32@example.net,Search returns nothing,The app crashes every time I open it since the last update. I already tried reinstalling.,2026-08-08T09:46:00Z
+37,Kemal Okafor,kemal.okafor15@example.com,Refund request,There is a charge on my statement I do not recognise. Can you explain what it is for?,2026-07-21T03:03:00Z
+38,Kemal Novak,kemal.novak94@example.com,Change email address,I want to change the email address on my account to a new one.,2026-01-30T23:10:00Z
+39,Lena Haddad,lena.haddad69@example.org,Cannot upload photos,When I press the checkout button nothing happens. The page just sits there. Call me on +1 415 555 0194.,2026-08-14T00:26:00Z
+40,Tara Petrov,tara.petrov70@example.net,Tracking not updating,The package arrived with the box crushed and the item inside is broken.,2026-03-21T14:14:00Z
+41,Zoe Kowalski,zoe.kowalski96@example.org,Cannot log in,Please delete my account and all data associated with it.,2026-08-26T11:26:00Z
+42,Kemal Moreau,kemal.moreau94@example.net,Where is my parcel,I need to change the delivery address for order #12291 before it ships. I need this fixed immediately.,2026-01-03T03:59:00Z
+43,Nia Adler,nia.adler69@example.org,Feedback,We run a small cafe and would like to discuss stocking your products. Call me on +1 202 555 0135.,2026-08-17T15:36:00Z
+44,Quinn Fischer,quinn.fischer27@example.org,Feedback,Do you ship to Iceland and how long would delivery take?,2026-06-14T16:36:00Z
+45,Femi Novak,femi.novak44@example.org,Password reset email missing,"The password reset email never arrives, I checked spam as well.",2026-05-26T12:35:00Z
+46,Quinn Fischer,quinn.fischer91@example.com,Wrong item delivered,I need to change the delivery address for order #60446 before it ships. This is urgent.,2026-07-18T01:24:00Z
+47,Quinn Novak,quinn.novak99@example.com,Two factor code not arriving,I cannot log into my account. It says my password is wrong but I just reset it. You can reach me at quinn.novak99@example.com.,2026-03-25T02:03:00Z
+48,Priya Ito,priya.ito95@example.com,Tracking not updating,The package arrived with the box crushed and the item inside is broken.,2026-07-24T14:21:00Z
+49,Elif Jensen,elif.jensen27@example.com,Cannot log in,I want to change the email address on my account to a new one.,2026-08-20T17:13:00Z
+50,Tara Fischer,tara.fischer24@example.org,Partnership inquiry,We run a small cafe and would like to discuss stocking your products.,2026-08-10T08:24:00Z
+51,Kemal Kowalski,kemal.kowalski51@example.com,Feedback,"Just wanted to say the new design looks great, thanks to the team. I need this fixed immediately.",2026-08-03T19:01:00Z
+52,Quinn Kowalski,quinn.kowalski71@example.org,Two factor code not arriving,I want to change the email address on my account to a new one.,2026-01-22T18:31:00Z
+53,Lena Silva,lena.silva74@example.com,Search returns nothing,Uploading a photo fails with an error at 90 percent. This happens on wifi and mobile data.,2026-03-22T11:18:00Z
+54,Jon Rossi,jon.rossi90@example.com,Store opening hours,What are the opening hours of your city centre store on holidays?,2026-10-08T16:31:00Z
+55,Uma Rossi,uma.rossi97@example.org,Cannot upload photos,In dark mode the text on the settings page is black on black and unreadable.,2026-10-01T15:39:00Z
+56,Jon Tanaka,jon.tanaka67@example.net,Refund request,The promo code from your newsletter was not applied at checkout for order #71749. Please help asap.,2026-06-22T03:21:00Z
+57,Femi Ito,femi.ito67@example.com,Do you ship abroad,What are the opening hours of your city centre store on holidays? This is urgent.,2026-05-11T16:41:00Z
+58,Uma Weber,uma.weber66@example.net,Cannot log in,Please delete my account and all data associated with it. You can reach me at uma.weber66@example.net.,2026-09-19T09:38:00Z
+59,Chloe Diaz,chloe.diaz47@example.org,Partnership inquiry,How long is the warranty on the coffee grinder and what does it cover? You can reach me at chloe.diaz47@example.org.,2026-08-21T06:43:00Z
+60,Ana Silva,ana.silva83@example.org,Dark mode broken,In dark mode the text on the settings page is black on black and unreadable.,2026-04-04T15:13:00Z
+61,Ines Petrov,ines.petrov82@example.net,Cancel my subscription,The promo code from your newsletter was not applied at checkout for order #95181. The card I used was 4111 1111 1111 1111.,2026-03-18T12:28:00Z
+62,Quinn Rossi,quinn.rossi71@example.org,Feedback,We run a small cafe and would like to discuss stocking your products. You can reach me at quinn.rossi71@example.org.,2026-02-05T08:23:00Z
+63,Ben Adler,ben.adler27@example.com,Checkout button does nothing,When I press the checkout button nothing happens. The page just sits there. Please help asap.,2026-07-25T02:58:00Z
+64,Mateo Tanaka,mateo.tanaka13@example.org,Package arrived damaged,help,2026-10-23T03:10:00Z
+65,Rosa Adler,rosa.adler49@example.net,Wrong item delivered,My parcel for order #23965 has not arrived after two weeks. Tracking has not moved.,2026-10-07T04:58:00Z
+66,Wen Haddad,wen.haddad76@example.org,Unexpected charge,The promo code from your newsletter was not applied at checkout for order #32539.,2026-05-04T12:05:00Z
+67,Femi Haddad,femi.haddad99@example.net,Delivery address change,Tracking for order #31286 has said label created for six days now. I need this fixed immediately.,2026-07-20T00:44:00Z
+68,Kemal Haddad,kemal.haddad81@example.org,Change email address,The two factor code SMS never arrives so I am locked out. Call me on +1 312 555 0143. This is urgent.,2026-06-16T03:06:00Z
+69,Wen Jensen,wen.jensen35@example.org,Question about warranty,Do you ship to Iceland and how long would delivery take?,2026-02-21T02:46:00Z
+70,Zoe Diaz,zoe.diaz79@example.org,Charged twice,There is a charge on my statement I do not recognise. Can you explain what it is for? You can reach me at zoe.diaz79@example.org.,2026-09-05T14:51:00Z
+71,Mateo Fischer,mateo.fischer20@example.net,Delete my account,The two factor code SMS never arrives so I am locked out. You can reach me at mateo.fischer20@example.net.,2026-08-01T02:16:00Z
+72,Wen Adler,wen.adler64@example.com,Delivery address change,My parcel for order #55860 has not arrived after two weeks. Tracking has not moved.,2026-08-09T01:18:00Z
+73,Wen Okafor,wen.okafor13@example.net,Delete my account,I cannot log into my account. It says my password is wrong but I just reset it.,2026-10-20T17:15:00Z
+74,Ben Garcia,ben.garcia20@example.org,Store opening hours,"Just wanted to say the new design looks great, thanks to the team. You can reach me at ben.garcia20@example.org.",2026-10-27T16:38:00Z
+75,Mateo Kowalski,mateo.kowalski50@example.com,Promo code not applied,I was charged twice for order #12767 this month. Please refund the duplicate payment. You can reach me at mateo.kowalski50@example.com.,2026-02-11T07:35:00Z
+76,Ben Silva,ben.silva92@example.com,Partnership inquiry,We run a small cafe and would like to discuss stocking your products.,2026-03-01T03:24:00Z
+77,Kemal Jensen,kemal.jensen24@example.org,Change email address,"The password reset email never arrives, I checked spam as well. Please help asap.",2026-01-10T07:28:00Z
+78,Rosa Petrov,rosa.petrov41@example.org,Invoice is wrong,My invoice for order #45027 shows the wrong amount. I expected the discounted price.,2026-03-06T06:13:00Z
+79,Lena Kowalski,lena.kowalski52@example.com,Where is my parcel,The package arrived with the box crushed and the item inside is broken.,2026-08-28T09:39:00Z
+80,Chloe Rossi,chloe.rossi72@example.com,App crashes on launch,When I press the checkout button nothing happens. The page just sits there.,2026-08-07T08:11:00Z
+81,Rosa Tanaka,rosa.tanaka24@example.net,Refund request,There is a charge on my statement I do not recognise. Can you explain what it is for?,2026-06-22T09:24:00Z
+82,Ines Ito,ines.ito29@example.com,Delivery address change,I need to change the delivery address for order #39473 before it ships.,2026-02-24T02:57:00Z
+83,Ana Fischer,ana.fischer83@example.com,Question about warranty,What are the opening hours of your city centre store on holidays?,2026-09-10T10:09:00Z
+84,Yusuf Brooks,yusuf.brooks24@example.net,Delete my account,I want to change the email address on my account to a new one.,2026-05-05T05:52:00Z
+85,Mateo Tanaka,mateo.tanaka52@example.net,Question about warranty,How long is the warranty on the coffee grinder and what does it cover?,2026-04-09T03:29:00Z
+86,Omar Ito,omar.ito73@example.org,Delete my account,"The password reset email never arrives, I checked spam as well.",2026-08-28T18:02:00Z
+87,Greta Petrov,greta.petrov14@example.net,Unexpected charge,I cancelled my subscription last week but I was billed again today.,2026-05-17T18:19:00Z
+88,Nia Eriksen,nia.eriksen45@example.com,Store opening hours,What are the opening hours of your city centre store on holidays? This is urgent.,2026-06-12T10:13:00Z
+89,Jon Diaz,jon.diaz52@example.org,Question about warranty,What are the opening hours of your city centre store on holidays?,2026-08-24T03:58:00Z
+90,Jon Okafor,jon.okafor51@example.com,Change email address,The two factor code SMS never arrives so I am locked out. You can reach me at jon.okafor51@example.com. This is urgent.,2026-09-16T20:07:00Z
+91,Kemal Rossi,kemal.rossi14@example.com,Delete my account,I want to change the email address on my account to a new one.,2026-04-14T06:07:00Z
+92,Omar Costa,omar.costa39@example.net,Feedback,Do you ship to Iceland and how long would delivery take? You can reach me at omar.costa39@example.net.,2026-07-29T06:38:00Z
+93,Mateo Weber,mateo.weber92@example.com,Dark mode broken,Uploading a photo fails with an error at 90 percent. This happens on wifi and mobile data.,2026-02-07T15:21:00Z
+94,Wen Costa,wen.costa55@example.net,Cannot upload photos,In dark mode the text on the settings page is black on black and unreadable. Call me on +1 202 555 0108.,2026-09-15T00:05:00Z
+95,Quinn Costa,quinn.costa41@example.net,Cannot log in,The two factor code SMS never arrives so I am locked out. You can reach me at quinn.costa41@example.net.,2026-07-15T11:53:00Z
+96,Priya Costa,priya.costa39@example.org,Store opening hours,"Just wanted to say the new design looks great, thanks to the team.",2026-04-18T06:40:00Z
+97,Tara Petrov,tara.petrov65@example.com,Password reset email missing,I cannot log into my account. It says my password is wrong but I just reset it.,2026-02-19T01:13:00Z
+98,Ben Garcia,ben.garcia65@example.com,Wrong item delivered,The package arrived with the box crushed and the item inside is broken. You can reach me at ben.garcia65@example.com.,2026-07-31T02:44:00Z
+99,Wen Garcia,wen.garcia18@example.net,Do you ship abroad,What are the opening hours of your city centre store on holidays?,2026-09-29T09:42:00Z
+100,Yusuf Eriksen,yusuf.eriksen93@example.com,Refund request,I cancelled my subscription last week but I was billed again today.,2026-01-25T22:02:00Z
+101,Yusuf Petrov,yusuf.petrov97@example.org,Change email address,"The password reset email never arrives, I checked spam as well. You can reach me at yusuf.petrov97@example.org. This is urgent.",2026-10-09T16:07:00Z
+102,Greta Brooks,greta.brooks19@example.com,Store opening hours,How long is the warranty on the coffee grinder and what does it cover?,2026-04-01T03:25:00Z
+103,Dev Rossi,dev.rossi90@example.com,App crashes on launch,The app crashes every time I open it since the last update. I already tried reinstalling. Call me on +1 617 555 0148.,2026-03-15T00:20:00Z
+104,Elif Okafor,elif.okafor25@example.net,Partnership inquiry,What are the opening hours of your city centre store on holidays?,2026-01-11T23:08:00Z
+105,Yusuf Eriksen,yusuf.eriksen41@example.org,Tracking not updating,I need to change the delivery address for order #24451 before it ships. Please help asap.,2026-02-28T06:51:00Z
+106,Kemal Diaz,kemal.diaz82@example.net,Where is my parcel,Tracking for order #48002 has said label created for six days now. You can reach me at kemal.diaz82@example.net.,2026-07-04T18:44:00Z
+107,Greta Larsen,greta.larsen13@example.net,Search returns nothing,In dark mode the text on the settings page is black on black and unreadable. You can reach me at greta.larsen13@example.net.,2026-02-07T04:30:00Z
+108,Jon Adler,jon.adler93@example.com,Delete my account,Please delete my account and all data associated with it. Call me on +1 415 555 0120.,2026-10-08T00:14:00Z
+109,Nia Okafor,nia.okafor45@example.com,Promo code not applied,,2026-04-10T14:06:00Z
+110,Dev Ito,dev.ito96@example.com,Refund request,My invoice for order #40794 shows the wrong amount. I expected the discounted price. I need this fixed immediately.,2026-10-07T15:26:00Z
+111,Omar Tanaka,omar.tanaka85@example.net,Partnership inquiry,Do you ship to Iceland and how long would delivery take?,2026-10-18T19:50:00Z
+112,Chloe Tanaka,chloe.tanaka88@example.net,Dark mode broken,When I press the checkout button nothing happens. The page just sits there.,2026-05-22T15:39:00Z
+113,Wen Novak,wen.novak80@example.com,Password reset email missing,I want to change the email address on my account to a new one. I need this fixed immediately.,2026-07-22T01:34:00Z
+114,Uma Costa,uma.costa50@example.org,Cannot log in,I want to change the email address on my account to a new one.,2026-04-05T01:24:00Z
+115,Rosa Haddad,rosa.haddad98@example.org,Change email address,The two factor code SMS never arrives so I am locked out.,2026-06-27T10:08:00Z
+116,Uma Larsen,uma.larsen93@example.org,Checkout button does nothing,When I press the checkout button nothing happens. The page just sits there. The card I used was 4111 1111 1111 1111.,2026-10-01T12:02:00Z
+117,Hiro Costa,hiro.costa96@example.com,Where is my parcel,The package arrived with the box crushed and the item inside is broken. Please help asap.,2026-04-22T16:13:00Z
+118,Mateo Adler,mateo.adler68@example.net,Question about warranty,Do you ship to Iceland and how long would delivery take? You can reach me at mateo.adler68@example.net.,2026-04-04T08:58:00Z
+119,Elif Kowalski,elif.kowalski80@example.com,Refund request,There is a charge on my statement I do not recognise. Can you explain what it is for? Call me on +1 312 555 0131.,2026-04-12T22:08:00Z
+120,Greta Okafor,greta.okafor89@example.com,Dark mode broken,The app crashes every time I open it since the last update. I already tried reinstalling. You can reach me at greta.okafor89@example.com.,2026-03-15T16:20:00Z
+121,Wen Garcia,wen.garcia61@example.com,Unexpected charge,My invoice for order #95277 shows the wrong amount. I expected the discounted price. Please help asap.,2026-03-20T06:43:00Z
+122,Wen Haddad,wen.haddad80@example.net,Package arrived damaged,I need to change the delivery address for order #55878 before it ships.,2026-06-17T12:23:00Z
+123,Lena Ito,lena.ito64@example.net,Do you ship abroad,Do you ship to Iceland and how long would delivery take? Call me on +1 617 555 0178.,2026-03-17T22:16:00Z
+124,Sven Weber,sven.weber45@example.net,Where is my parcel,The package arrived with the box crushed and the item inside is broken.,2026-08-25T01:53:00Z
+125,Ben Okafor,ben.okafor77@example.com,Cannot log in,I want to change the email address on my account to a new one. The card I used was 4111 1111 1111 1111.,2026-09-20T06:12:00Z
+126,Uma Diaz,uma.diaz15@example.com,Delivery address change,Tracking for order #68085 has said label created for six days now.,2026-10-02T23:30:00Z
+127,Priya Haddad,priya.haddad38@example.org,Delivery address change,The package arrived with the box crushed and the item inside is broken.,2026-06-17T19:17:00Z
+128,Viktor Silva,viktor.silva46@example.com,Feedback,"Just wanted to say the new design looks great, thanks to the team.",2026-07-05T20:06:00Z
+129,Femi Rossi,femi.rossi60@example.net,Dark mode broken,In dark mode the text on the settings page is black on black and unreadable.,2026-08-09T11:14:00Z
+130,Sven Haddad,sven.haddad77@example.com,Partnership inquiry,What are the opening hours of your city centre store on holidays? I need this fixed immediately.,2026-02-21T23:43:00Z
+131,Viktor Okafor,viktor.okafor21@example.net,Checkout button does nothing,,2026-06-17T17:21:00Z
+132,Hiro Okafor,hiro.okafor22@example.net,Partnership inquiry,Do you ship to Iceland and how long would delivery take?,2026-05-30T09:20:00Z
+133,Priya Adler,priya.adler59@example.com,Partnership inquiry,How long is the warranty on the coffee grinder and what does it cover? Call me on +1 202 555 0174.,2026-09-13T17:04:00Z
+134,Hiro Petrov,hiro.petrov58@example.net,Wrong item delivered,The package arrived with the box crushed and the item inside is broken. You can reach me at hiro.petrov58@example.net.,2026-02-10T13:19:00Z
+135,Nia Diaz,nia.diaz85@example.org,Search returns nothing,In dark mode the text on the settings page is black on black and unreadable.,2026-09-29T10:28:00Z
+136,Mateo Haddad,mateo.haddad12@example.com,Checkout button does nothing,When I press the checkout button nothing happens. The page just sits there. I need this fixed immediately.,2026-04-25T07:56:00Z
+137,Priya Adler,priya.adler16@example.com,App crashes on launch,The app crashes every time I open it since the last update. I already tried reinstalling. Please help asap.,2026-01-29T06:25:00Z
+138,Dev Jensen,dev.jensen91@example.org,Charged twice,I was charged twice for order #43806 this month. Please refund the duplicate payment. You can reach me at dev.jensen91@example.org.,2026-03-14T11:36:00Z
+139,Femi Moreau,femi.moreau86@example.com,Feedback,How long is the warranty on the coffee grinder and what does it cover? I need this fixed immediately.,2026-03-08T07:05:00Z
+140,Femi Garcia,femi.garcia74@example.org,Delivery address change,Tracking for order #78589 has said label created for six days now. Call me on +1 617 555 0183.,2026-01-28T10:17:00Z
+141,Quinn Kowalski,quinn.kowalski39@example.org,Unexpected charge,I was charged twice for order #35302 this month. Please refund the duplicate payment. Please help asap.,2026-09-13T15:48:00Z
+142,Mateo Haddad,mateo.haddad86@example.com,Refund request,I cancelled my subscription last week but I was billed again today.,2026-06-27T04:16:00Z
+143,Femi Tanaka,femi.tanaka59@example.net,Promo code not applied,I was charged twice for order #56653 this month. Please refund the duplicate payment. You can reach me at femi.tanaka59@example.net. Please help asap.,2026-04-23T00:07:00Z
+144,Wen Haddad,wen.haddad31@example.org,Dark mode broken,In dark mode the text on the settings page is black on black and unreadable.,2026-06-24T00:07:00Z
+145,Yusuf Costa,yusuf.costa67@example.org,Where is my parcel,I need to change the delivery address for order #67091 before it ships. This is urgent.,2026-10-14T23:50:00Z
+146,Ana Costa,ana.costa36@example.org,Store opening hours,What are the opening hours of your city centre store on holidays?,2026-02-18T22:50:00Z
+147,Elif Adler,elif.adler72@example.com,Delete my account,I cannot log into my account. It says my password is wrong but I just reset it.,2026-09-28T02:36:00Z
+148,Uma Haddad,uma.haddad30@example.org,Refund request,The promo code from your newsletter was not applied at checkout for order #72593.,2026-03-13T07:41:00Z
+149,Mateo Rossi,mateo.rossi16@example.com,Cancel my subscription,There is a charge on my statement I do not recognise. Can you explain what it is for?,2026-01-19T09:41:00Z
+150,Greta Kowalski,greta.kowalski13@example.com,Charged twice,My invoice for order #47731 shows the wrong amount. I expected the discounted price.,2026-05-15T13:56:00Z
+151,Chloe Silva,chloe.silva29@example.net,Question about warranty,"Just wanted to say the new design looks great, thanks to the team. This is urgent.",2026-04-09T11:39:00Z
+152,Rosa Jensen,rosa.jensen25@example.com,Checkout button does nothing,When I press the checkout button nothing happens. The page just sits there. You can reach me at rosa.jensen25@example.com.,2026-04-05T08:17:00Z
+153,Hiro Rossi,hiro.rossi63@example.net,Charged twice,My invoice for order #33452 shows the wrong amount. I expected the discounted price.,2026-08-17T07:05:00Z
+154,Nia Ito,nia.ito81@example.com,Charged twice,The promo code from your newsletter was not applied at checkout for order #11469. You can reach me at nia.ito81@example.com.,2026-08-27T20:32:00Z
+155,Zoe Jensen,zoe.jensen34@example.org,Unexpected charge,I cancelled my subscription last week but I was billed again today.,2026-10-15T09:15:00Z
+156,Ben Ito,ben.ito53@example.com,Refund request,I cancelled my subscription last week but I was billed again today. This is urgent.,2026-03-28T07:42:00Z
+157,Tara Rossi,tara.rossi23@example.com,Search returns nothing,Uploading a photo fails with an error at 90 percent. This happens on wifi and mobile data. You can reach me at tara.rossi23@example.com.,2026-03-11T05:35:00Z
+158,Tara Haddad,tara.haddad13@example.com,Cannot log in,"The password reset email never arrives, I checked spam as well.",2026-08-02T08:54:00Z
+159,Hiro Ito,hiro.ito62@example.com,Search returns nothing,The app crashes every time I open it since the last update. I already tried reinstalling. Call me on +1 415 555 0139.,2026-05-06T15:52:00Z
+160,Hiro Rossi,hiro.rossi62@example.net,Cannot log in,The two factor code SMS never arrives so I am locked out. You can reach me at hiro.rossi62@example.net.,2026-09-25T09:46:00Z
+161,Zoe Weber,zoe.weber23@example.org,Partnership inquiry,How long is the warranty on the coffee grinder and what does it cover?,2026-05-27T20:06:00Z
+162,Dev Moreau,dev.moreau13@example.net,Feedback,Do you ship to Iceland and how long would delivery take? You can reach me at dev.moreau13@example.net.,2026-03-05T22:57:00Z
+163,Viktor Petrov,viktor.petrov75@example.net,Two factor code not arriving,Please delete my account and all data associated with it.,2026-05-14T06:18:00Z
+164,Quinn Ito,quinn.ito14@example.org,Refund request,There is a charge on my statement I do not recognise. Can you explain what it is for? Call me on +1 617 555 0110.,2026-01-06T19:20:00Z
+165,Zoe Haddad,zoe.haddad15@example.org,Question about warranty,What are the opening hours of your city centre store on holidays? You can reach me at zoe.haddad15@example.org.,2026-09-27T16:29:00Z
+166,Nia Petrov,nia.petrov83@example.com,Wrong item delivered,I received a blue kettle but I ordered the red one (order #80842). Call me on +1 312 555 0150.,2026-09-27T20:13:00Z
+167,Lena Larsen,lena.larsen70@example.net,Promo code not applied,There is a charge on my statement I do not recognise. Can you explain what it is for? You can reach me at lena.larsen70@example.net. I need this fixed immediately.,2026-04-16T07:57:00Z
+168,Zoe Jensen,zoe.jensen41@example.com,Promo code not applied,My invoice for order #18663 shows the wrong amount. I expected the discounted price.,2026-05-01T10:31:00Z
+169,Yusuf Ito,yusuf.ito34@example.com,Dark mode broken,Search returns no results even for products I can see on the home page.,2026-04-01T18:16:00Z
+170,Uma Larsen,uma.larsen87@example.com,Tracking not updating,The package arrived with the box crushed and the item inside is broken.,2026-09-08T08:29:00Z
+171,Chloe Fischer,chloe.fischer45@example.com,Dark mode broken,The app crashes every time I open it since the last update. I already tried reinstalling. You can reach me at chloe.fischer45@example.com.,2026-04-17T11:30:00Z
+172,Yusuf Kowalski,yusuf.kowalski21@example.com,Feedback,Do you ship to Iceland and how long would delivery take?,2026-08-19T12:10:00Z
+173,Nia Eriksen,nia.eriksen92@example.com,Cannot upload photos,The app crashes every time I open it since the last update. I already tried reinstalling. You can reach me at nia.eriksen92@example.com. This is urgent.,2026-10-24T09:32:00Z
+174,Kemal Haddad,kemal.haddad26@example.net,Partnership inquiry,Do you ship to Iceland and how long would delivery take?,2026-08-04T08:11:00Z
+175,Omar Fischer,omar.fischer78@example.org,Promo code not applied,I was charged twice for order #42750 this month. Please refund the duplicate payment.,2026-02-14T19:45:00Z
+176,Elif Novak,elif.novak25@example.com,Where is my parcel,I received a blue kettle but I ordered the red one (order #91825). You can reach me at elif.novak25@example.com.,2026-03-13T10:21:00Z
+177,Ben Brooks,ben.brooks36@example.net,Refund request,There is a charge on my statement I do not recognise. Can you explain what it is for?,2026-07-29T20:39:00Z
+178,Mateo Adler,mateo.adler87@example.org,Invoice is wrong,There is a charge on my statement I do not recognise. Can you explain what it is for?,2026-04-06T13:11:00Z
+179,Hiro Diaz,hiro.diaz46@example.org,Change email address,I cannot log into my account. It says my password is wrong but I just reset it. You can reach me at hiro.diaz46@example.org.,2026-08-16T01:47:00Z
+180,Sven Novak,sven.novak63@example.com,Dark mode broken,When I press the checkout button nothing happens. The page just sits there. Please help asap.,2026-01-04T08:45:00Z
+181,Greta Fischer,greta.fischer87@example.org,Checkout button does nothing,In dark mode the text on the settings page is black on black and unreadable. Call me on +1 617 555 0184.,2026-08-20T02:53:00Z
+182,Ines Ito,ines.ito22@example.org,Wrong item delivered,Tracking for order #71427 has said label created for six days now. Call me on +1 202 555 0158. This is urgent.,2026-10-18T04:48:00Z
+183,Femi Ito,femi.ito39@example.com,Feedback,How long is the warranty on the coffee grinder and what does it cover? You can reach me at femi.ito39@example.com.,2026-05-26T18:40:00Z
+184,Yusuf Garcia,yusuf.garcia42@example.net,Delivery address change,My parcel for order #78442 has not arrived after two weeks. Tracking has not moved.,2026-03-08T10:07:00Z
+185,Uma Jensen,uma.jensen23@example.net,Package arrived damaged,Tracking for order #49158 has said label created for six days now.,2026-01-18T05:26:00Z
+186,Quinn Okafor,quinn.okafor42@example.org,Two factor code not arriving,I cannot log into my account. It says my password is wrong but I just reset it.,2026-04-28T19:23:00Z
+187,Dev Larsen,dev.larsen22@example.net,Checkout button does nothing,Uploading a photo fails with an error at 90 percent. This happens on wifi and mobile data.,2026-08-04T10:37:00Z
+188,Kemal Kowalski,kemal.kowalski48@example.com,Feedback,What are the opening hours of your city centre store on holidays?,2026-02-21T11:45:00Z
+189,Sven Novak,sven.novak54@example.com,App crashes on launch,When I press the checkout button nothing happens. The page just sits there. Call me on +1 617 555 0143.,2026-09-04T15:47:00Z
+190,Tara Novak,tara.novak67@example.org,Search returns nothing,In dark mode the text on the settings page is black on black and unreadable. You can reach me at tara.novak67@example.org.,2026-05-31T10:16:00Z
+191,Jon Kowalski,jon.kowalski51@example.org,Search returns nothing,Search returns no results even for products I can see on the home page.,2026-06-03T09:57:00Z
+192,Ben Weber,ben.weber58@example.com,Change email address,I cannot log into my account. It says my password is wrong but I just reset it. You can reach me at ben.weber58@example.com.,2026-08-01T07:56:00Z
+193,Jon Ito,jon.ito62@example.net,Change email address,The two factor code SMS never arrives so I am locked out.,2026-04-03T17:42:00Z
+194,Priya Ito,priya.ito29@example.com,Charged twice,The promo code from your newsletter was not applied at checkout for order #57071. You can reach me at priya.ito29@example.com.,2026-09-14T17:21:00Z
+195,Ben Silva,ben.silva24@example.org,Cancel my subscription,The promo code from your newsletter was not applied at checkout for order #30898.,2026-05-14T04:08:00Z
+196,Yusuf Larsen,yusuf.larsen62@example.com,Feedback,What are the opening hours of your city centre store on holidays? You can reach me at yusuf.larsen62@example.com.,2026-02-27T22:13:00Z
+197,Dev Okafor,dev.okafor28@example.org,Where is my parcel,The package arrived with the box crushed and the item inside is broken.,2026-03-18T06:41:00Z
+198,Yusuf Petrov,yusuf.petrov30@example.net,Where is my parcel,The package arrived with the box crushed and the item inside is broken.,2026-07-11T12:59:00Z
+199,Sven Kowalski,sven.kowalski12@example.org,Store opening hours,What are the opening hours of your city centre store on holidays? You can reach me at sven.kowalski12@example.org.,2026-06-16T18:47:00Z
+200,Kemal Adler,kemal.adler76@example.com,Password reset email missing,Please delete my account and all data associated with it.,2026-10-18T20:59:00Z
+201,Lena Ito,lena.ito25@example.net,Do you ship abroad,We run a small cafe and would like to discuss stocking your products. Call me on +1 312 555 0140.,2026-06-06T17:19:00Z
+202,Femi Silva,femi.silva56@example.org,Cannot upload photos,Search returns no results even for products I can see on the home page.,2026-05-18T08:45:00Z
+203,Hiro Rossi,hiro.rossi98@example.com,Question about warranty,We run a small cafe and would like to discuss stocking your products. Please help asap.,2026-04-20T11:03:00Z
+204,Lena Tanaka,lena.tanaka80@example.com,Tracking not updating,The package arrived with the box crushed and the item inside is broken.,2026-01-23T08:52:00Z
+205,Yusuf Silva,yusuf.silva96@example.org,Search returns nothing,In dark mode the text on the settings page is black on black and unreadable. Call me on +1 312 555 0166. I need this fixed immediately.,2026-10-05T07:24:00Z
+206,Quinn Garcia,quinn.garcia65@example.net,Unexpected charge,My invoice for order #20180 shows the wrong amount. I expected the discounted price.,2026-04-04T07:47:00Z
+207,Zoe Fischer,zoe.fischer81@example.org,Change email address,The two factor code SMS never arrives so I am locked out.,2026-02-15T18:38:00Z
+208,Greta Adler,greta.adler87@example.net,Partnership inquiry,Do you ship to Iceland and how long would delivery take? Call me on +1 312 555 0178.,2026-06-05T22:03:00Z
+209,Omar Haddad,omar.haddad36@example.com,Do you ship abroad,We run a small cafe and would like to discuss stocking your products.,2026-01-14T07:11:00Z
+210,Ben Novak,ben.novak92@example.net,Cannot upload photos,When I press the checkout button nothing happens. The page just sits there.,2026-06-18T04:42:00Z
+211,Sven Petrov,sven.petrov73@example.com,Cannot log in,"The password reset email never arrives, I checked spam as well.",2026-04-02T11:29:00Z
+212,Greta Brooks,greta.brooks14@example.net,Invoice is wrong,My invoice for order #40271 shows the wrong amount. I expected the discounted price.,2026-05-10T09:18:00Z
+213,Nia Silva,nia.silva28@example.org,Charged twice,The promo code from your newsletter was not applied at checkout for order #91339. You can reach me at nia.silva28@example.org.,2026-09-03T21:43:00Z
+214,Nia Eriksen,nia.eriksen20@example.com,App crashes on launch,The app crashes every time I open it since the last update. I already tried reinstalling.,2026-01-11T16:44:00Z
+215,Omar Diaz,omar.diaz52@example.com,Dark mode broken,When I press the checkout button nothing happens. The page just sits there. The card I used was 4111 1111 1111 1111. Please help asap.,2026-06-24T00:00:00Z
+216,Omar Ito,omar.ito45@example.com,Two factor code not arriving,I cannot log into my account. It says my password is wrong but I just reset it. You can reach me at omar.ito45@example.com.,2026-02-19T04:02:00Z
+217,Hiro Petrov,hiro.petrov60@example.org,Unexpected charge,I cancelled my subscription last week but I was billed again today. Call me on +1 202 555 0192.,2026-09-02T06:00:00Z
+218,Uma Eriksen,uma.eriksen13@example.net,Promo code not applied,The promo code from your newsletter was not applied at checkout for order #52254. Please help asap.,2026-08-10T00:22:00Z
+219,Dev Tanaka,dev.tanaka97@example.com,Checkout button does nothing,When I press the checkout button nothing happens. The page just sits there. Call me on +1 415 555 0177.,2026-01-05T12:24:00Z
+220,Viktor Weber,viktor.weber90@example.net,Question about warranty,How long is the warranty on the coffee grinder and what does it cover? Please help asap.,2026-02-28T02:37:00Z
+221,Zoe Larsen,zoe.larsen20@example.org,Do you ship abroad,What are the opening hours of your city centre store on holidays?,2026-08-14T15:56:00Z
+222,Chloe Larsen,chloe.larsen75@example.net,Do you ship abroad,"Just wanted to say the new design looks great, thanks to the team.",2026-09-25T01:25:00Z
+223,Elif Weber,elif.weber12@example.net,Cancel my subscription,I cancelled my subscription last week but I was billed again today. You can reach me at elif.weber12@example.net. This is urgent.,2026-03-31T23:12:00Z
+224,Quinn Ito,quinn.ito40@example.com,Delivery address change,The package arrived with the box crushed and the item inside is broken. The card I used was 4111 1111 1111 1111.,2026-07-02T19:52:00Z
+225,Uma Moreau,uma.moreau50@example.com,Cancel my subscription,I cancelled my subscription last week but I was billed again today.,2026-06-29T10:45:00Z
+226,Yusuf Okafor,yusuf.okafor97@example.com,App crashes on launch,The app crashes every time I open it since the last update. I already tried reinstalling.,2026-07-16T10:18:00Z
+227,Nia Haddad,nia.haddad66@example.net,Store opening hours,Do you ship to Iceland and how long would delivery take? Please help asap.,2026-09-10T08:19:00Z
+228,Chloe Garcia,chloe.garcia50@example.net,Tracking not updating,Tracking for order #60731 has said label created for six days now.,2026-02-22T07:56:00Z
+229,Nia Jensen,nia.jensen60@example.net,App crashes on launch,Uploading a photo fails with an error at 90 percent. This happens on wifi and mobile data.,2026-03-28T06:58:00Z
+230,Greta Okafor,greta.okafor52@example.org,Store opening hours,Do you ship to Iceland and how long would delivery take? Please help asap.,2026-09-21T20:16:00Z
+231,Sven Jensen,sven.jensen11@example.com,Refund request,My invoice for order #62165 shows the wrong amount. I expected the discounted price.,2026-10-01T11:44:00Z
+232,Greta Okafor,greta.okafor15@example.com,Delivery address change,I need to change the delivery address for order #25261 before it ships. You can reach me at greta.okafor15@example.com.,2026-06-28T23:19:00Z
+233,Rosa Garcia,rosa.garcia55@example.net,Do you ship abroad,How long is the warranty on the coffee grinder and what does it cover? You can reach me at rosa.garcia55@example.net.,2026-02-12T17:18:00Z
+234,Greta Larsen,greta.larsen43@example.org,Do you ship abroad,What are the opening hours of your city centre store on holidays? I need this fixed immediately.,2026-03-11T16:35:00Z
+235,Femi Silva,femi.silva57@example.org,Delete my account,The two factor code SMS never arrives so I am locked out.,2026-02-23T02:27:00Z
+236,Jon Brooks,jon.brooks46@example.net,Checkout button does nothing,Search returns no results even for products I can see on the home page.,2026-05-03T03:04:00Z
+237,Lena Weber,lena.weber58@example.com,Search returns nothing,In dark mode the text on the settings page is black on black and unreadable.,2026-07-20T03:23:00Z
+238,Dev Adler,dev.adler21@example.net,Delete my account,Please delete my account and all data associated with it.,2026-04-29T17:32:00Z
+239,Yusuf Adler,yusuf.adler12@example.net,Checkout button does nothing,The app crashes every time I open it since the last update. I already tried reinstalling.,2026-04-26T20:48:00Z
+240,Nia Rossi,nia.rossi16@example.net,Promo code not applied,The promo code from your newsletter was not applied at checkout for order #51326.,2026-07-25T23:43:00Z
+241,Omar Okafor,omar.okafor30@example.com,Feedback,Do you ship to Iceland and how long would delivery take?,2026-07-01T00:08:00Z
+242,Femi Okafor,femi.okafor98@example.com,Cannot log in,Please delete my account and all data associated with it.,2026-06-10T21:01:00Z
+243,Sven Tanaka,sven.tanaka85@example.org,Wrong item delivered,Tracking for order #29565 has said label created for six days now. You can reach me at sven.tanaka85@example.org.,2026-01-04T13:54:00Z
+244,Dev Adler,dev.adler10@example.com,Cancel my subscription,The promo code from your newsletter was not applied at checkout for order #10009. You can reach me at dev.adler10@example.com.,2026-02-14T07:45:00Z
+245,Ana Weber,ana.weber32@example.com,Password reset email missing,I want to change the email address on my account to a new one.,2026-01-10T16:41:00Z
+246,Elif Larsen,elif.larsen17@example.com,Checkout button does nothing,Search returns no results even for products I can see on the home page. You can reach me at elif.larsen17@example.com.,2026-04-23T11:21:00Z
+247,Kemal Haddad,kemal.haddad54@example.org,Cannot upload photos,Uploading a photo fails with an error at 90 percent. This happens on wifi and mobile data.,2026-01-02T13:55:00Z
+248,Tara Ito,tara.ito32@example.com,Store opening hours,We run a small cafe and would like to discuss stocking your products.,2026-05-21T07:22:00Z
+249,Viktor Rossi,viktor.rossi64@example.org,Package arrived damaged,Tracking for order #84407 has said label created for six days now. Please help asap.,2026-03-13T06:47:00Z
+250,Viktor Weber,viktor.weber70@example.org,Refund request,There is a charge on my statement I do not recognise. Can you explain what it is for? Call me on +1 202 555 0107.,2026-02-04T00:58:00Z
+251,Femi Rossi,femi.rossi94@example.com,Checkout button does nothing,The app crashes every time I open it since the last update. I already tried reinstalling. You can reach me at femi.rossi94@example.com.,2026-04-08T21:47:00Z
+252,Tara Tanaka,tara.tanaka53@example.com,Partnership inquiry,What are the opening hours of your city centre store on holidays? The card I used was 4111 1111 1111 1111. This is urgent.,2026-02-21T10:16:00Z
+253,Kemal Tanaka,kemal.tanaka40@example.net,Wrong item delivered,I need to change the delivery address for order #23707 before it ships. You can reach me at kemal.tanaka40@example.net.,2026-06-27T00:58:00Z
+254,Sven Novak,sven.novak81@example.net,Cannot upload photos,The app crashes every time I open it since the last update. I already tried reinstalling. You can reach me at sven.novak81@example.net.,2026-03-20T03:55:00Z
+255,Wen Petrov,wen.petrov48@example.com,Promo code not applied,There is a charge on my statement I do not recognise. Can you explain what it is for? You can reach me at wen.petrov48@example.com.,2026-09-09T14:17:00Z
+256,Kemal Garcia,kemal.garcia39@example.net,Store opening hours,"Just wanted to say the new design looks great, thanks to the team. This is urgent.",2026-01-17T21:02:00Z
+257,Kemal Rossi,kemal.rossi11@example.net,Unexpected charge,There is a charge on my statement I do not recognise. Can you explain what it is for?,2026-01-20T00:23:00Z
+258,Uma Adler,uma.adler64@example.net,Unexpected charge,I cancelled my subscription last week but I was billed again today.,2026-07-27T19:09:00Z
+259,Hiro Ito,hiro.ito35@example.com,Invoice is wrong,I cancelled my subscription last week but I was billed again today.,2026-08-01T03:15:00Z
+260,Ben Fischer,ben.fischer42@example.com,Delivery address change,I need to change the delivery address for order #95158 before it ships.,2026-07-28T21:37:00Z
+261,Viktor Tanaka,viktor.tanaka22@example.com,Tracking not updating,The package arrived with the box crushed and the item inside is broken. You can reach me at viktor.tanaka22@example.com. I need this fixed immediately.,2026-06-02T08:57:00Z
+262,Ines Eriksen,ines.eriksen50@example.com,Delete my account,I want to change the email address on my account to a new one. You can reach me at ines.eriksen50@example.com. I need this fixed immediately.,2026-10-01T23:20:00Z
+263,Rosa Costa,rosa.costa39@example.com,Two factor code not arriving,Please delete my account and all data associated with it.,2026-07-30T22:30:00Z
+264,Dev Costa,dev.costa25@example.org,Cannot upload photos,Uploading a photo fails with an error at 90 percent. This happens on wifi and mobile data. Call me on +1 617 555 0125.,2026-03-08T18:44:00Z
+265,Chloe Jensen,chloe.jensen75@example.net,Question about warranty,How long is the warranty on the coffee grinder and what does it cover?,2026-04-07T15:26:00Z
+266,Elif Ito,elif.ito26@example.org,Search returns nothing,Uploading a photo fails with an error at 90 percent. This happens on wifi and mobile data.,2026-07-10T18:19:00Z
+267,Elif Tanaka,elif.tanaka95@example.com,Do you ship abroad,"Just wanted to say the new design looks great, thanks to the team. Please help asap.",2026-03-10T16:52:00Z
+268,Wen Silva,wen.silva28@example.com,Password reset email missing,I cannot log into my account. It says my password is wrong but I just reset it. The card I used was 4111 1111 1111 1111.,2026-09-15T07:22:00Z
+269,Kemal Ito,kemal.ito46@example.com,Invoice is wrong,My invoice for order #11473 shows the wrong amount. I expected the discounted price. Please help asap.,2026-10-18T11:10:00Z
+270,Sven Jensen,sven.jensen56@example.org,Wrong item delivered,The package arrived with the box crushed and the item inside is broken.,2026-07-28T22:48:00Z
+271,Femi Adler,femi.adler93@example.com,Question about warranty,We run a small cafe and would like to discuss stocking your products.,2026-08-31T09:43:00Z
+272,Dev Diaz,dev.diaz51@example.net,Delivery address change,I received a blue kettle but I ordered the red one (order #88141).,2026-04-04T15:01:00Z
+273,Priya Garcia,priya.garcia95@example.net,Store opening hours,Do you ship to Iceland and how long would delivery take?,2026-10-25T00:14:00Z
+274,Chloe Tanaka,chloe.tanaka31@example.org,Feedback,How long is the warranty on the coffee grinder and what does it cover? You can reach me at chloe.tanaka31@example.org.,2026-09-14T15:28:00Z
+275,Ana Weber,ana.weber58@example.org,Cancel my subscription,My invoice for order #78607 shows the wrong amount. I expected the discounted price.,2026-06-28T05:01:00Z
+276,Dev Adler,dev.adler31@example.net,Delete my account,I want to change the email address on my account to a new one.,2026-07-05T06:16:00Z
+277,Kemal Diaz,kemal.diaz58@example.net,Question about warranty,Do you ship to Iceland and how long would delivery take?,2026-10-27T06:50:00Z
+278,Nia Fischer,nia.fischer97@example.net,App crashes on launch,Uploading a photo fails with an error at 90 percent. This happens on wifi and mobile data.,2026-02-18T08:53:00Z
+279,Tara Diaz,tara.diaz69@example.com,Refund request,I was charged twice for order #39300 this month. Please refund the duplicate payment. You can reach me at tara.diaz69@example.com.,2026-04-25T05:02:00Z
+280,Rosa Larsen,rosa.larsen26@example.com,Password reset email missing,"The password reset email never arrives, I checked spam as well.",2026-04-10T14:40:00Z
+281,Zoe Petrov,zoe.petrov94@example.org,Question about warranty,Do you ship to Iceland and how long would delivery take? I need this fixed immediately.,2026-10-19T00:16:00Z
+282,Priya Tanaka,priya.tanaka15@example.net,Delivery address change,I received a blue kettle but I ordered the red one (order #99753). Call me on +1 312 555 0181.,2026-04-07T17:00:00Z
+283,Chloe Silva,chloe.silva73@example.org,Store opening hours,Do you ship to Iceland and how long would delivery take?,2026-06-30T22:12:00Z
+284,Rosa Kowalski,rosa.kowalski19@example.net,Checkout button does nothing,When I press the checkout button nothing happens. The page just sits there. I need this fixed immediately.,2026-07-21T01:29:00Z
+285,Rosa Rossi,rosa.rossi61@example.com,Cannot upload photos,Search returns no results even for products I can see on the home page. You can reach me at rosa.rossi61@example.com.,2026-01-23T16:07:00Z
+286,Ana Garcia,ana.garcia29@example.org,Partnership inquiry,"Just wanted to say the new design looks great, thanks to the team.",2026-07-11T01:17:00Z
+287,Ben Diaz,ben.diaz81@example.org,Question about warranty,What are the opening hours of your city centre store on holidays? The card I used was 4111 1111 1111 1111.,2026-04-02T09:15:00Z
+288,Zoe Novak,zoe.novak63@example.net,Package arrived damaged,My parcel for order #13787 has not arrived after two weeks. Tracking has not moved.,2026-05-09T00:23:00Z
+289,Ines Brooks,ines.brooks46@example.com,Tracking not updating,I need to change the delivery address for order #42565 before it ships.,2026-03-03T22:39:00Z
+290,Greta Diaz,greta.diaz53@example.com,Password reset email missing,Please delete my account and all data associated with it.,2026-06-10T17:30:00Z
+291,Mateo Weber,mateo.weber70@example.net,Unexpected charge,I cancelled my subscription last week but I was billed again today.,2026-08-31T10:05:00Z
+292,Omar Silva,omar.silva12@example.com,Two factor code not arriving,The two factor code SMS never arrives so I am locked out. I need this fixed immediately.,2026-10-18T04:56:00Z
+293,Hiro Silva,hiro.silva82@example.org,Delivery address change,Tracking for order #22147 has said label created for six days now. Call me on +1 312 555 0135.,2026-09-16T23:11:00Z
+294,Chloe Costa,chloe.costa87@example.com,Cancel my subscription,I was charged twice for order #49592 this month. Please refund the duplicate payment. Please help asap.,2026-03-29T08:50:00Z
+295,Rosa Costa,rosa.costa53@example.org,Search returns nothing,The app crashes every time I open it since the last update. I already tried reinstalling.,2026-09-03T00:43:00Z
+296,Rosa Silva,rosa.silva48@example.org,Cannot log in,"The password reset email never arrives, I checked spam as well.",2026-06-27T14:00:00Z
+297,Ana Diaz,ana.diaz54@example.net,Change email address,The two factor code SMS never arrives so I am locked out. Call me on +1 617 555 0181.,2026-08-23T19:44:00Z
+298,Femi Diaz,femi.diaz55@example.org,Unexpected charge,I cancelled my subscription last week but I was billed again today. You can reach me at femi.diaz55@example.org. This is urgent.,2026-02-06T06:28:00Z
+299,Ben Jensen,ben.jensen78@example.com,Delete my account,Please delete my account and all data associated with it.,2026-01-22T03:13:00Z
+300,Kemal Okafor,kemal.okafor92@example.org,Promo code not applied,There is a charge on my statement I do not recognise. Can you explain what it is for?,2026-01-26T01:09:00Z
+301,Ines Adler,ines.adler60@example.com,Promo code not applied,My invoice for order #12244 shows the wrong amount. I expected the discounted price.,2026-05-31T04:48:00Z
+302,Jon Fischer,jon.fischer59@example.net,Two factor code not arriving,I want to change the email address on my account to a new one. Call me on +1 202 555 0186.,2026-10-13T01:12:00Z
+303,Mateo Adler,mateo.adler91@example.org,Two factor code not arriving,The two factor code SMS never arrives so I am locked out.,2026-10-02T06:08:00Z
+304,Priya Moreau,priya.moreau62@example.net,Password reset email missing,I want to change the email address on my account to a new one. Please help asap.,2026-09-16T18:36:00Z
+305,Elif Garcia,elif.garcia49@example.net,Change email address,Please delete my account and all data associated with it. Call me on +1 617 555 0167.,2026-08-01T13:03:00Z
+306,Ines Eriksen,ines.eriksen56@example.net,Cannot upload photos,The app crashes every time I open it since the last update. I already tried reinstalling.,2026-04-09T16:20:00Z
+307,Jon Diaz,jon.diaz55@example.net,Dark mode broken,The app crashes every time I open it since the last update. I already tried reinstalling.,2026-07-12T12:08:00Z
+308,Chloe Kowalski,chloe.kowalski23@example.com,Delete my account,Please delete my account and all data associated with it.,2026-09-02T17:19:00Z
+309,Jon Jensen,jon.jensen92@example.net,Feedback,What are the opening hours of your city centre store on holidays?,2026-10-03T09:55:00Z
+310,Sven Eriksen,sven.eriksen59@example.net,Where is my parcel,The package arrived with the box crushed and the item inside is broken. Call me on +1 415 555 0119.,2026-06-01T14:21:00Z
+311,Priya Rossi,priya.rossi17@example.org,Do you ship abroad,We run a small cafe and would like to discuss stocking your products.,2026-06-18T20:52:00Z
+312,Jon Diaz,jon.diaz18@example.net,Promo code not applied,There is a charge on my statement I do not recognise. Can you explain what it is for?,2026-10-07T02:01:00Z
+313,Elif Adler,elif.adler92@example.com,Feedback,We run a small cafe and would like to discuss stocking your products.,2026-06-20T08:00:00Z
+314,Ben Garcia,ben.garcia56@example.net,Unexpected charge,I was charged twice for order #12199 this month. Please refund the duplicate payment.,2026-07-02T14:31:00Z
+315,Quinn Adler,quinn.adler90@example.org,Wrong item delivered,The package arrived with the box crushed and the item inside is broken. You can reach me at quinn.adler90@example.org.,2026-01-27T23:54:00Z
+316,Zoe Silva,zoe.silva36@example.com,Where is my parcel,I received a blue kettle but I ordered the red one (order #69492). Please help asap.,2026-01-11T08:57:00Z
+317,Uma Larsen,uma.larsen43@example.com,Do you ship abroad,"Just wanted to say the new design looks great, thanks to the team.",2026-01-10T21:53:00Z
+318,Chloe Haddad,chloe.haddad29@example.net,Cannot upload photos,Search returns no results even for products I can see on the home page.,2026-07-04T21:17:00Z
+319,Omar Jensen,omar.jensen50@example.com,Checkout button does nothing,When I press the checkout button nothing happens. The page just sits there.,2026-09-19T05:20:00Z
+320,Ben Diaz,ben.diaz72@example.net,Cannot upload photos,Search returns no results even for products I can see on the home page. You can reach me at ben.diaz72@example.net.,2026-10-06T10:12:00Z
+321,Lena Okafor,lena.okafor36@example.net,Cannot upload photos,When I press the checkout button nothing happens. The page just sits there. Call me on +1 312 555 0192.,2026-08-30T02:09:00Z
+322,Ana Novak,ana.novak68@example.org,Do you ship abroad,"Just wanted to say the new design looks great, thanks to the team. You can reach me at ana.novak68@example.org.",2026-02-04T18:37:00Z
+323,Jon Brooks,jon.brooks88@example.com,Cannot log in,"The password reset email never arrives, I checked spam as well. Call me on +1 617 555 0132.",2026-10-21T14:05:00Z
+324,Omar Garcia,omar.garcia23@example.org,Change email address,I cannot log into my account. It says my password is wrong but I just reset it. You can reach me at omar.garcia23@example.org.,2026-01-20T20:19:00Z
+325,Quinn Eriksen,quinn.eriksen30@example.com,App crashes on launch,When I press the checkout button nothing happens. The page just sits there. You can reach me at quinn.eriksen30@example.com.,2026-06-14T18:02:00Z
+326,Wen Ito,wen.ito43@example.com,Feedback,,2026-10-04T04:00:00Z
+327,Rosa Silva,rosa.silva20@example.com,Wrong item delivered,I received a blue kettle but I ordered the red one (order #20460). You can reach me at rosa.silva20@example.com.,2026-03-16T15:55:00Z
+328,Sven Larsen,sven.larsen37@example.com,Two factor code not arriving,I want to change the email address on my account to a new one.,2026-09-05T14:10:00Z
+329,Uma Moreau,uma.moreau93@example.com,Password reset email missing,I want to change the email address on my account to a new one. Call me on +1 202 555 0177. I need this fixed immediately.,2026-09-04T18:27:00Z
+330,Femi Jensen,femi.jensen28@example.net,Cannot log in,I cannot log into my account. It says my password is wrong but I just reset it. You can reach me at femi.jensen28@example.net.,2026-10-12T05:43:00Z
+331,Lena Petrov,lena.petrov46@example.org,Delivery address change,I received a blue kettle but I ordered the red one (order #36811).,2026-06-24T14:35:00Z
+332,Sven Novak,sven.novak83@example.org,Partnership inquiry,We run a small cafe and would like to discuss stocking your products. Call me on +1 415 555 0111.,2026-01-29T02:43:00Z
+333,Elif Diaz,elif.diaz32@example.com,Search returns nothing,In dark mode the text on the settings page is black on black and unreadable.,2026-02-16T14:29:00Z
+334,Hiro Weber,hiro.weber55@example.net,Cannot log in,I want to change the email address on my account to a new one.,2026-04-06T12:02:00Z
+335,Priya Costa,priya.costa98@example.net,Question about warranty,"Just wanted to say the new design looks great, thanks to the team.",2026-08-07T06:32:00Z
+336,Lena Jensen,lena.jensen93@example.com,Password reset email missing,I cannot log into my account. It says my password is wrong but I just reset it. You can reach me at lena.jensen93@example.com.,2026-05-19T11:27:00Z
+337,Rosa Jensen,rosa.jensen58@example.net,Store opening hours,Do you ship to Iceland and how long would delivery take? I need this fixed immediately.,2026-10-19T10:40:00Z
+338,Tara Silva,tara.silva36@example.com,Tracking not updating,I need to change the delivery address for order #30725 before it ships. Call me on +1 617 555 0141.,2026-08-19T14:22:00Z
+339,Quinn Moreau,quinn.moreau27@example.org,Dark mode broken,The app crashes every time I open it since the last update. I already tried reinstalling.,2026-10-14T09:14:00Z
+340,Ines Tanaka,ines.tanaka87@example.com,Where is my parcel,My parcel for order #79098 has not arrived after two weeks. Tracking has not moved.,2026-08-01T21:41:00Z
+341,Yusuf Rossi,yusuf.rossi51@example.org,Search returns nothing,When I press the checkout button nothing happens. The page just sits there.,2026-06-24T11:02:00Z
+342,Jon Diaz,jon.diaz61@example.com,Feedback,How long is the warranty on the coffee grinder and what does it cover? Call me on +1 415 555 0120.,2026-08-10T03:58:00Z
+343,Ben Novak,ben.novak44@example.net,Invoice is wrong,I was charged twice for order #55211 this month. Please refund the duplicate payment. You can reach me at ben.novak44@example.net.,2026-07-22T06:24:00Z
+344,Chloe Garcia,chloe.garcia45@example.org,Search returns nothing,When I press the checkout button nothing happens. The page just sits there. The card I used was 4111 1111 1111 1111.,2026-08-10T07:43:00Z
+345,Zoe Garcia,zoe.garcia87@example.org,Checkout button does nothing,The app crashes every time I open it since the last update. I already tried reinstalling.,2026-02-10T07:08:00Z
+346,Ben Rossi,ben.rossi47@example.net,Package arrived damaged,I received a blue kettle but I ordered the red one (order #86793).,2026-04-22T15:28:00Z
+347,Dev Larsen,dev.larsen26@example.com,Tracking not updating,My parcel for order #40158 has not arrived after two weeks. Tracking has not moved. You can reach me at dev.larsen26@example.com.,2026-02-20T23:23:00Z
+348,Lena Weber,lena.weber84@example.com,Cannot log in,"The password reset email never arrives, I checked spam as well. Call me on +1 415 555 0182.",2026-09-23T10:40:00Z
+349,Dev Novak,dev.novak78@example.com,Cannot upload photos,In dark mode the text on the settings page is black on black and unreadable. I need this fixed immediately.,2026-03-09T15:48:00Z
+350,Ben Petrov,ben.petrov23@example.org,Charged twice,I cancelled my subscription last week but I was billed again today. Please help asap.,2026-09-28T12:29:00Z
+351,Lena Brooks,lena.brooks26@example.com,Change email address,I cannot log into my account. It says my password is wrong but I just reset it.,2026-09-04T02:24:00Z
+352,Wen Jensen,wen.jensen35@example.com,Where is my parcel,The package arrived with the box crushed and the item inside is broken. I need this fixed immediately.,2026-04-29T00:51:00Z
+353,Omar Weber,omar.weber36@example.org,Package arrived damaged,The package arrived with the box crushed and the item inside is broken. You can reach me at omar.weber36@example.org.,2026-06-02T03:53:00Z
+354,Chloe Silva,chloe.silva17@example.org,Cannot log in,I want to change the email address on my account to a new one. Call me on +1 312 555 0173.,2026-02-28T09:23:00Z
+355,Hiro Diaz,hiro.diaz70@example.net,Delete my account,I cannot log into my account. It says my password is wrong but I just reset it.,2026-01-19T03:38:00Z
+356,Ines Weber,ines.weber19@example.org,Invoice is wrong,There is a charge on my statement I do not recognise. Can you explain what it is for? Call me on +1 617 555 0167.,2026-03-10T23:36:00Z
+357,Uma Petrov,uma.petrov96@example.org,Two factor code not arriving,I cannot log into my account. It says my password is wrong but I just reset it.,2026-05-28T11:04:00Z
+358,Kemal Garcia,kemal.garcia31@example.com,Checkout button does nothing,Uploading a photo fails with an error at 90 percent. This happens on wifi and mobile data. Please help asap.,2026-03-13T21:47:00Z
+359,Quinn Moreau,quinn.moreau25@example.net,Two factor code not arriving,"The password reset email never arrives, I checked spam as well.",2026-05-16T22:16:00Z
+360,Ines Adler,ines.adler29@example.com,Feedback,"Just wanted to say the new design looks great, thanks to the team.",2026-01-16T21:02:00Z
+361,Ana Kowalski,ana.kowalski26@example.com,Question about warranty,We run a small cafe and would like to discuss stocking your products. You can reach me at ana.kowalski26@example.com.,2026-02-25T08:00:00Z
+362,Lena Jensen,lena.jensen14@example.org,Invoice is wrong,The promo code from your newsletter was not applied at checkout for order #92437. You can reach me at lena.jensen14@example.org.,2026-09-28T15:38:00Z
+363,Hiro Novak,hiro.novak28@example.net,Cannot log in,I want to change the email address on my account to a new one. You can reach me at hiro.novak28@example.net. I need this fixed immediately.,2026-06-04T11:19:00Z
+364,Hiro Costa,hiro.costa22@example.com,Tracking not updating,Tracking for order #62185 has said label created for six days now.,2026-06-15T07:21:00Z
+365,Yusuf Brooks,yusuf.brooks82@example.net,Partnership inquiry,,2026-01-01T18:35:00Z
+366,Mateo Haddad,mateo.haddad50@example.net,Dark mode broken,When I press the checkout button nothing happens. The page just sits there. Call me on +1 415 555 0159.,2026-01-01T14:23:00Z
+367,Tara Tanaka,tara.tanaka41@example.org,Change email address,The two factor code SMS never arrives so I am locked out. Call me on +1 312 555 0196.,2026-09-04T05:57:00Z
+368,Kemal Kowalski,kemal.kowalski54@example.com,Dark mode broken,In dark mode the text on the settings page is black on black and unreadable.,2026-04-14T04:24:00Z
+369,Jon Diaz,jon.diaz65@example.org,Partnership inquiry,"Just wanted to say the new design looks great, thanks to the team. Please help asap.",2026-09-26T05:17:00Z
+370,Mateo Silva,mateo.silva13@example.net,Unexpected charge,I was charged twice for order #26450 this month. Please refund the duplicate payment.,2026-02-11T07:37:00Z
+371,Quinn Adler,quinn.adler99@example.com,Cannot log in,"The password reset email never arrives, I checked spam as well.",2026-10-22T02:23:00Z
+372,Yusuf Petrov,yusuf.petrov92@example.net,Delete my account,The two factor code SMS never arrives so I am locked out. Please help asap.,2026-09-07T23:37:00Z
+373,Quinn Larsen,quinn.larsen61@example.org,Two factor code not arriving,"The password reset email never arrives, I checked spam as well.",2026-02-14T11:02:00Z
+374,Nia Garcia,nia.garcia14@example.org,Question about warranty,How long is the warranty on the coffee grinder and what does it cover? You can reach me at nia.garcia14@example.org.,2026-01-13T09:14:00Z
+375,Lena Fischer,lena.fischer11@example.net,Wrong item delivered,Tracking for order #47203 has said label created for six days now. You can reach me at lena.fischer11@example.net.,2026-10-26T10:17:00Z
+376,Jon Ito,jon.ito77@example.net,Dark mode broken,The app crashes every time I open it since the last update. I already tried reinstalling. The card I used was 4111 1111 1111 1111.,2026-04-11T04:02:00Z
+377,Femi Novak,femi.novak54@example.org,Refund request,My invoice for order #56241 shows the wrong amount. I expected the discounted price. Call me on +1 202 555 0141.,2026-08-07T12:56:00Z
+378,Viktor Adler,viktor.adler81@example.com,Delete my account,I want to change the email address on my account to a new one.,2026-03-14T18:13:00Z
+379,Elif Okafor,elif.okafor36@example.net,Store opening hours,We run a small cafe and would like to discuss stocking your products. Please help asap.,2026-05-12T14:17:00Z
+380,Nia Petrov,nia.petrov89@example.net,Refund request,I cancelled my subscription last week but I was billed again today. Call me on +1 617 555 0135.,2026-04-29T13:50:00Z
+381,Uma Moreau,uma.moreau61@example.org,Where is my parcel,The package arrived with the box crushed and the item inside is broken.,2026-04-05T00:56:00Z
+382,Greta Okafor,greta.okafor84@example.net,Do you ship abroad,What are the opening hours of your city centre store on holidays? This is urgent.,2026-08-13T19:10:00Z
+383,Elif Weber,elif.weber66@example.net,Dark mode broken,The app crashes every time I open it since the last update. I already tried reinstalling.,2026-05-06T06:55:00Z
+384,Nia Moreau,nia.moreau93@example.net,Question about warranty,How long is the warranty on the coffee grinder and what does it cover?,2026-05-19T02:15:00Z
+385,Femi Okafor,femi.okafor63@example.org,Charged twice,I was charged twice for order #75674 this month. Please refund the duplicate payment.,2026-04-26T20:25:00Z
+386,Yusuf Moreau,yusuf.moreau28@example.org,Refund request,I cancelled my subscription last week but I was billed again today. You can reach me at yusuf.moreau28@example.org.,2026-05-12T08:09:00Z
+387,Femi Fischer,femi.fischer34@example.com,Cancel my subscription,There is a charge on my statement I do not recognise. Can you explain what it is for?,2026-07-13T18:01:00Z
+388,Nia Haddad,nia.haddad29@example.net,Cancel my subscription,I cancelled my subscription last week but I was billed again today. You can reach me at nia.haddad29@example.net. I need this fixed immediately.,2026-03-22T19:50:00Z
+389,Dev Haddad,dev.haddad61@example.net,Password reset email missing,Please delete my account and all data associated with it. The card I used was 4111 1111 1111 1111.,2026-07-19T19:13:00Z
+390,Hiro Weber,hiro.weber54@example.com,Partnership inquiry,How long is the warranty on the coffee grinder and what does it cover? The card I used was 4111 1111 1111 1111. Please help asap.,2026-02-07T04:17:00Z
+391,Priya Tanaka,priya.tanaka97@example.com,Promo code not applied,I was charged twice for order #36563 this month. Please refund the duplicate payment. You can reach me at priya.tanaka97@example.com.,2026-09-08T00:12:00Z
+392,Quinn Novak,quinn.novak63@example.org,Delete my account,I cannot log into my account. It says my password is wrong but I just reset it. The card I used was 4111 1111 1111 1111.,2026-09-03T20:47:00Z
+393,Uma Rossi,uma.rossi36@example.org,Wrong item delivered,Tracking for order #79806 has said label created for six days now. Call me on +1 415 555 0132.,2026-04-09T10:55:00Z
+394,Nia Diaz,nia.diaz10@example.org,Tracking not updating,My parcel for order #53576 has not arrived after two weeks. Tracking has not moved. I need this fixed immediately.,2026-03-20T13:05:00Z
+395,Sven Okafor,sven.okafor30@example.com,App crashes on launch,Search returns no results even for products I can see on the home page. Please help asap.,2026-01-22T17:31:00Z
+396,Zoe Haddad,zoe.haddad74@example.net,App crashes on launch,In dark mode the text on the settings page is black on black and unreadable.,2026-08-08T02:24:00Z
+397,Kemal Rossi,kemal.rossi99@example.net,Package arrived damaged,The package arrived with the box crushed and the item inside is broken. Please help asap.,2026-09-19T18:06:00Z
+398,Femi Okafor,femi.okafor20@example.com,Password reset email missing,I cannot log into my account. It says my password is wrong but I just reset it.,2026-07-05T03:12:00Z
+399,Kemal Larsen,kemal.larsen91@example.com,Do you ship abroad,Do you ship to Iceland and how long would delivery take?,2026-08-13T11:05:00Z
+400,Tara Brooks,tara.brooks23@example.net,Feedback,What are the opening hours of your city centre store on holidays? You can reach me at tara.brooks23@example.net.,2026-03-27T20:29:00Z
+401,Viktor Eriksen,viktor.eriksen41@example.org,Feedback,We run a small cafe and would like to discuss stocking your products.,2026-02-28T05:20:00Z
+402,Ines Costa,ines.costa47@example.net,Promo code not applied,My invoice for order #64078 shows the wrong amount. I expected the discounted price. You can reach me at ines.costa47@example.net.,2026-10-19T10:23:00Z
+403,Mateo Adler,mateo.adler86@example.com,Unexpected charge,The promo code from your newsletter was not applied at checkout for order #34096.,2026-09-14T05:35:00Z
+404,Quinn Petrov,quinn.petrov55@example.com,Feedback,What are the opening hours of your city centre store on holidays?,2026-01-15T14:13:00Z
+405,Nia Eriksen,nia.eriksen61@example.net,Cannot log in,I want to change the email address on my account to a new one. You can reach me at nia.eriksen61@example.net.,2026-03-27T12:44:00Z
+406,Greta Tanaka,greta.tanaka26@example.net,Cannot upload photos,Uploading a photo fails with an error at 90 percent. This happens on wifi and mobile data. I need this fixed immediately.,2026-06-11T19:39:00Z
+407,Omar Okafor,omar.okafor90@example.com,Checkout button does nothing,Uploading a photo fails with an error at 90 percent. This happens on wifi and mobile data.,2026-04-03T22:40:00Z
+408,Kemal Kowalski,kemal.kowalski95@example.com,Search returns nothing,The app crashes every time I open it since the last update. I already tried reinstalling.,2026-01-16T00:42:00Z
+409,Ana Rossi,ana.rossi11@example.com,Partnership inquiry,We run a small cafe and would like to discuss stocking your products. You can reach me at ana.rossi11@example.com.,2026-04-02T17:25:00Z
+410,Priya Diaz,priya.diaz37@example.com,Search returns nothing,Search returns no results even for products I can see on the home page. You can reach me at priya.diaz37@example.com.,2026-06-14T23:52:00Z
+411,Ana Costa,ana.costa90@example.net,Question about warranty,Do you ship to Iceland and how long would delivery take? You can reach me at ana.costa90@example.net.,2026-05-04T14:07:00Z
+412,Yusuf Fischer,yusuf.fischer76@example.net,Do you ship abroad,How long is the warranty on the coffee grinder and what does it cover?,2026-06-17T12:50:00Z
+413,Tara Rossi,tara.rossi62@example.com,App crashes on launch,The app crashes every time I open it since the last update. I already tried reinstalling.,2026-06-17T04:55:00Z
+414,Greta Petrov,greta.petrov43@example.com,Checkout button does nothing,The app crashes every time I open it since the last update. I already tried reinstalling.,2026-04-10T23:21:00Z
+415,Priya Larsen,priya.larsen20@example.net,Delete my account,"The password reset email never arrives, I checked spam as well. You can reach me at priya.larsen20@example.net.",2026-05-02T11:03:00Z
+416,Femi Weber,femi.weber74@example.net,Delivery address change,My parcel for order #52767 has not arrived after two weeks. Tracking has not moved. You can reach me at femi.weber74@example.net.,2026-03-01T09:26:00Z
+417,Priya Rossi,priya.rossi88@example.org,Feedback,What are the opening hours of your city centre store on holidays? You can reach me at priya.rossi88@example.org.,2026-05-11T08:21:00Z
+418,Uma Eriksen,uma.eriksen73@example.org,Where is my parcel,My parcel for order #41537 has not arrived after two weeks. Tracking has not moved. Please help asap.,2026-04-05T12:25:00Z
+419,Ines Petrov,ines.petrov95@example.net,Password reset email missing,I cannot log into my account. It says my password is wrong but I just reset it. You can reach me at ines.petrov95@example.net.,2026-10-07T16:20:00Z
+420,Priya Eriksen,priya.eriksen47@example.org,Do you ship abroad,What are the opening hours of your city centre store on holidays?,2026-07-09T00:26:00Z
+421,Ben Haddad,ben.haddad74@example.com,Where is my parcel,My parcel for order #61648 has not arrived after two weeks. Tracking has not moved.,2026-03-30T01:50:00Z
+422,Sven Novak,sven.novak67@example.com,Package arrived damaged,My parcel for order #70283 has not arrived after two weeks. Tracking has not moved. You can reach me at sven.novak67@example.com.,2026-06-16T08:32:00Z
+423,Kemal Jensen,kemal.jensen57@example.com,Dark mode broken,When I press the checkout button nothing happens. The page just sits there.,2026-05-20T14:11:00Z
+424,Priya Fischer,priya.fischer66@example.net,Delivery address change,I need to change the delivery address for order #16308 before it ships. You can reach me at priya.fischer66@example.net.,2026-04-17T04:20:00Z
+425,Ines Costa,ines.costa11@example.org,Package arrived damaged,I received a blue kettle but I ordered the red one (order #96164). You can reach me at ines.costa11@example.org.,2026-07-07T21:51:00Z
+426,Priya Adler,priya.adler92@example.net,Tracking not updating,My parcel for order #79172 has not arrived after two weeks. Tracking has not moved.,2026-08-12T14:50:00Z
+427,Rosa Rossi,rosa.rossi20@example.org,Cannot upload photos,When I press the checkout button nothing happens. The page just sits there.,2026-02-03T00:36:00Z
+428,Nia Novak,nia.novak10@example.com,Search returns nothing,Search returns no results even for products I can see on the home page. You can reach me at nia.novak10@example.com.,2026-06-08T18:34:00Z
+429,Yusuf Jensen,yusuf.jensen26@example.com,Cannot upload photos,The app crashes every time I open it since the last update. I already tried reinstalling.,2026-04-12T14:24:00Z
+430,Hiro Weber,hiro.weber20@example.org,Charged twice,There is a charge on my statement I do not recognise. Can you explain what it is for?,2026-03-09T23:52:00Z
+431,Greta Petrov,greta.petrov48@example.com,Cancel my subscription,My invoice for order #46742 shows the wrong amount. I expected the discounted price. Please help asap.,2026-02-25T06:32:00Z
+432,Greta Weber,greta.weber62@example.net,Store opening hours,"Just wanted to say the new design looks great, thanks to the team. Call me on +1 202 555 0173.",2026-01-09T06:22:00Z
+433,Elif Moreau,elif.moreau86@example.net,Cancel my subscription,I was charged twice for order #46433 this month. Please refund the duplicate payment. Call me on +1 202 555 0159.,2026-01-04T22:56:00Z
+434,Dev Fischer,dev.fischer37@example.net,Wrong item delivered,I need to change the delivery address for order #15440 before it ships. Call me on +1 415 555 0193.,2026-09-20T20:43:00Z
+435,Ines Kowalski,ines.kowalski90@example.net,App crashes on launch,Search returns no results even for products I can see on the home page. Call me on +1 202 555 0129. This is urgent.,2026-04-13T16:05:00Z
+436,Quinn Tanaka,quinn.tanaka47@example.net,Cannot log in,I want to change the email address on my account to a new one.,2026-03-05T20:19:00Z
+437,Viktor Kowalski,viktor.kowalski42@example.net,Change email address,I want to change the email address on my account to a new one.,2026-04-20T18:37:00Z
+438,Greta Petrov,greta.petrov48@example.net,Dark mode broken,Uploading a photo fails with an error at 90 percent. This happens on wifi and mobile data.,2026-07-24T10:15:00Z
+439,Omar Kowalski,omar.kowalski55@example.com,Promo code not applied,There is a charge on my statement I do not recognise. Can you explain what it is for?,2026-09-08T12:40:00Z
+440,Mateo Petrov,mateo.petrov33@example.net,Delivery address change,Tracking for order #14927 has said label created for six days now. This is urgent.,2026-07-25T01:40:00Z
+441,Yusuf Diaz,yusuf.diaz71@example.com,Invoice is wrong,There is a charge on my statement I do not recognise. Can you explain what it is for? Call me on +1 415 555 0128.,2026-05-28T04:18:00Z
+442,Hiro Ito,hiro.ito76@example.net,Cannot log in,"The password reset email never arrives, I checked spam as well. You can reach me at hiro.ito76@example.net.",2026-05-13T01:11:00Z
+443,Priya Adler,priya.adler24@example.org,App crashes on launch,Search returns no results even for products I can see on the home page. The card I used was 4111 1111 1111 1111.,2026-05-16T03:58:00Z
+444,Rosa Eriksen,rosa.eriksen74@example.com,Charged twice,I cancelled my subscription last week but I was billed again today. You can reach me at rosa.eriksen74@example.com.,2026-09-25T15:17:00Z
+445,Mateo Garcia,mateo.garcia83@example.org,Unexpected charge,help,2026-09-13T18:19:00Z
+446,Viktor Kowalski,viktor.kowalski33@example.com,Cancel my subscription,I was charged twice for order #11858 this month. Please refund the duplicate payment.,2026-08-29T02:44:00Z
+447,Viktor Jensen,viktor.jensen98@example.com,Two factor code not arriving,The two factor code SMS never arrives so I am locked out.,2026-07-30T12:59:00Z
+448,Quinn Silva,quinn.silva23@example.org,Search returns nothing,The app crashes every time I open it since the last update. I already tried reinstalling.,2026-01-16T03:50:00Z
+449,Sven Novak,sven.novak18@example.net,Charged twice,I was charged twice for order #90413 this month. Please refund the duplicate payment. Please help asap.,2026-05-19T02:23:00Z
+450,Uma Haddad,uma.haddad94@example.net,Delivery address change,My parcel for order #91196 has not arrived after two weeks. Tracking has not moved.,2026-05-25T15:09:00Z
+451,Uma Jensen,uma.jensen16@example.com,Password reset email missing,I cannot log into my account. It says my password is wrong but I just reset it. You can reach me at uma.jensen16@example.com.,2026-02-28T18:38:00Z
+452,Jon Moreau,jon.moreau29@example.com,App crashes on launch,Search returns no results even for products I can see on the home page. You can reach me at jon.moreau29@example.com.,2026-04-17T15:50:00Z
+453,Tara Jensen,tara.jensen34@example.com,App crashes on launch,Uploading a photo fails with an error at 90 percent. This happens on wifi and mobile data.,2026-01-10T04:52:00Z
+454,Mateo Moreau,mateo.moreau11@example.com,Password reset email missing,"The password reset email never arrives, I checked spam as well. You can reach me at mateo.moreau11@example.com.",2026-08-04T15:36:00Z
+455,Yusuf Garcia,yusuf.garcia73@example.net,Where is my parcel,I need to change the delivery address for order #35687 before it ships.,2026-06-25T12:47:00Z
+456,Dev Fischer,dev.fischer51@example.org,Refund request,The promo code from your newsletter was not applied at checkout for order #58041.,2026-07-25T20:32:00Z
+457,Mateo Garcia,mateo.garcia92@example.org,Cannot upload photos,In dark mode the text on the settings page is black on black and unreadable.,2026-07-29T20:18:00Z
+458,Viktor Costa,viktor.costa60@example.org,Search returns nothing,Search returns no results even for products I can see on the home page.,2026-06-19T13:58:00Z
+459,Rosa Weber,rosa.weber98@example.org,Refund request,I was charged twice for order #53915 this month. Please refund the duplicate payment. You can reach me at rosa.weber98@example.org. This is urgent.,2026-04-08T22:28:00Z
+460,Quinn Novak,quinn.novak41@example.org,Promo code not applied,I cancelled my subscription last week but I was billed again today.,2026-10-19T21:22:00Z
+461,Ines Garcia,ines.garcia75@example.org,Do you ship abroad,What are the opening hours of your city centre store on holidays?,2026-04-12T07:26:00Z
+462,Mateo Tanaka,mateo.tanaka75@example.com,Store opening hours,"Just wanted to say the new design looks great, thanks to the team. You can reach me at mateo.tanaka75@example.com.",2026-03-28T11:51:00Z
+463,Tara Eriksen,tara.eriksen66@example.org,Partnership inquiry,Do you ship to Iceland and how long would delivery take?,2026-06-12T03:39:00Z
+464,Nia Ito,nia.ito29@example.com,Cannot upload photos,Uploading a photo fails with an error at 90 percent. This happens on wifi and mobile data. You can reach me at nia.ito29@example.com.,2026-01-30T23:26:00Z
+465,Mateo Kowalski,mateo.kowalski97@example.org,Password reset email missing,I want to change the email address on my account to a new one. You can reach me at mateo.kowalski97@example.org.,2026-07-18T06:18:00Z
+466,Ben Eriksen,ben.eriksen99@example.com,Search returns nothing,The app crashes every time I open it since the last update. I already tried reinstalling.,2026-07-15T01:35:00Z
+467,Yusuf Eriksen,yusuf.eriksen28@example.org,Package arrived damaged,I received a blue kettle but I ordered the red one (order #95801).,2026-08-12T18:06:00Z
+468,Quinn Petrov,quinn.petrov22@example.org,Package arrived damaged,Tracking for order #23900 has said label created for six days now. I need this fixed immediately.,2026-05-10T14:04:00Z
+469,Viktor Haddad,viktor.haddad74@example.net,Checkout button does nothing,When I press the checkout button nothing happens. The page just sits there. You can reach me at viktor.haddad74@example.net.,2026-03-29T00:29:00Z
+470,Elif Silva,elif.silva36@example.org,Wrong item delivered,Tracking for order #20201 has said label created for six days now.,2026-10-17T10:06:00Z
+471,Wen Brooks,wen.brooks66@example.net,Delivery address change,The package arrived with the box crushed and the item inside is broken.,2026-04-05T06:24:00Z
+472,Uma Ito,uma.ito33@example.net,Unexpected charge,I cancelled my subscription last week but I was billed again today.,2026-10-16T22:16:00Z
+473,Wen Ito,wen.ito54@example.com,Do you ship abroad,"Just wanted to say the new design looks great, thanks to the team.",2026-08-23T07:19:00Z
+474,Lena Haddad,lena.haddad41@example.org,Question about warranty,"Just wanted to say the new design looks great, thanks to the team.",2026-05-28T22:05:00Z
+475,Ines Jensen,ines.jensen35@example.net,Two factor code not arriving,The two factor code SMS never arrives so I am locked out. I need this fixed immediately.,2026-07-02T07:29:00Z
+476,Wen Haddad,wen.haddad60@example.net,Delete my account,The two factor code SMS never arrives so I am locked out. Please help asap.,2026-07-14T04:34:00Z
+477,Yusuf Costa,yusuf.costa35@example.net,Question about warranty,"Just wanted to say the new design looks great, thanks to the team. You can reach me at yusuf.costa35@example.net. I need this fixed immediately.",2026-01-25T13:18:00Z
+478,Ana Weber,ana.weber84@example.net,Delete my account,I cannot log into my account. It says my password is wrong but I just reset it. This is urgent.,2026-02-08T16:08:00Z
+479,Ana Tanaka,ana.tanaka26@example.org,Cannot log in,The two factor code SMS never arrives so I am locked out. The card I used was 4111 1111 1111 1111.,2026-09-20T12:00:00Z
+480,Uma Petrov,uma.petrov58@example.org,Question about warranty,Do you ship to Iceland and how long would delivery take? You can reach me at uma.petrov58@example.org.,2026-04-25T02:57:00Z
+481,Ines Jensen,ines.jensen59@example.com,Promo code not applied,I cancelled my subscription last week but I was billed again today. You can reach me at ines.jensen59@example.com.,2026-05-18T16:07:00Z
+482,Nia Brooks,nia.brooks51@example.net,Partnership inquiry,We run a small cafe and would like to discuss stocking your products. You can reach me at nia.brooks51@example.net. I need this fixed immediately.,2026-01-03T00:43:00Z
+483,Elif Adler,elif.adler71@example.com,Cannot upload photos,In dark mode the text on the settings page is black on black and unreadable.,2026-09-01T10:28:00Z
+484,Ines Kowalski,ines.kowalski38@example.org,Package arrived damaged,My parcel for order #97567 has not arrived after two weeks. Tracking has not moved. Call me on +1 202 555 0147.,2026-08-25T03:59:00Z
+485,Greta Adler,greta.adler76@example.net,Do you ship abroad,"Just wanted to say the new design looks great, thanks to the team.",2026-02-21T09:23:00Z
+486,Mateo Larsen,mateo.larsen36@example.net,Wrong item delivered,I need to change the delivery address for order #86551 before it ships.,2026-03-08T02:56:00Z
+487,Zoe Silva,zoe.silva97@example.org,Promo code not applied,There is a charge on my statement I do not recognise. Can you explain what it is for?,2026-03-15T09:36:00Z
+488,Zoe Tanaka,zoe.tanaka11@example.com,Package arrived damaged,I received a blue kettle but I ordered the red one (order #93063).,2026-07-13T01:24:00Z
+489,Ben Okafor,ben.okafor48@example.net,Cannot upload photos,When I press the checkout button nothing happens. The page just sits there.,2026-05-31T15:00:00Z
+490,Lena Larsen,lena.larsen73@example.com,Wrong item delivered,I received a blue kettle but I ordered the red one (order #22094). You can reach me at lena.larsen73@example.com. This is urgent.,2026-04-09T23:01:00Z
+491,Quinn Weber,quinn.weber49@example.org,Feedback,We run a small cafe and would like to discuss stocking your products. Call me on +1 617 555 0189. I need this fixed immediately.,2026-03-10T00:17:00Z
+492,Dev Weber,dev.weber21@example.com,Cancel my subscription,There is a charge on my statement I do not recognise. Can you explain what it is for?,2026-05-21T14:36:00Z
+493,Femi Novak,femi.novak60@example.com,Cannot log in,The two factor code SMS never arrives so I am locked out.,2026-01-22T17:15:00Z
+494,Mateo Kowalski,mateo.kowalski97@example.org,Store opening hours,What are the opening hours of your city centre store on holidays? The card I used was 4111 1111 1111 1111.,2026-01-18T02:48:00Z
+495,Zoe Diaz,zoe.diaz54@example.org,Tracking not updating,Tracking for order #70558 has said label created for six days now.,2026-03-11T09:12:00Z
+496,Nia Larsen,nia.larsen79@example.net,Password reset email missing,I cannot log into my account. It says my password is wrong but I just reset it. You can reach me at nia.larsen79@example.net.,2026-05-17T07:39:00Z
+497,Ben Adler,ben.adler79@example.org,Password reset email missing,The two factor code SMS never arrives so I am locked out. You can reach me at ben.adler79@example.org. Please help asap.,2026-09-26T06:22:00Z
+498,Ben Moreau,ben.moreau73@example.org,Do you ship abroad,We run a small cafe and would like to discuss stocking your products.,2026-09-01T19:27:00Z
+499,Nia Costa,nia.costa97@example.com,Search returns nothing,When I press the checkout button nothing happens. The page just sits there. You can reach me at nia.costa97@example.com.,2026-04-09T10:16:00Z
+500,Tara Eriksen,tara.eriksen12@example.com,Cannot upload photos,Uploading a photo fails with an error at 90 percent. This happens on wifi and mobile data.,2026-07-24T13:23:00Z

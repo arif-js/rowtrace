@@ -6,8 +6,9 @@ import {
   formatIssues,
   parseYamlDocument,
   validatePipeline,
+  type PluginRegistry,
 } from '@rowtrace/core';
-import { CliProject, type CliEnv } from '../project.js';
+import { allowedDirs, CliProject, type CliEnv } from '../project.js';
 import { NodeEngine } from '../engine.js';
 
 /**
@@ -18,7 +19,7 @@ import { NodeEngine } from '../engine.js';
 export async function validateCommand(
   file: string | undefined,
   env: CliEnv,
-  opts: { data?: boolean } = {},
+  opts: { data?: boolean; registry?: PluginRegistry } = {},
 ): Promise<number> {
   let path: string;
   try {
@@ -27,7 +28,7 @@ export async function validateCommand(
     env.stderr(`${(e as Error).message}\n`);
     return 1;
   }
-  const registry = createDefaultRegistry();
+  const registry = opts.registry ?? createDefaultRegistry();
   let result;
   try {
     result = validatePipeline(parseYamlDocument(readFileSync(path, 'utf8')), registry);
@@ -38,8 +39,10 @@ export async function validateCommand(
   if (result.warnings.length) env.stderr(formatIssues(result.warnings) + '\n');
   const errors = [...result.errors];
   if (result.ok && opts.data !== false) {
-    const engine = new NodeEngine();
     const root = dirname(path);
+    const engine = new NodeEngine(':memory:', {
+      allowedDirectories: [root, ...allowedDirs(env.env)],
+    });
     try {
       errors.push(
         ...(await checkPipelineColumns({
