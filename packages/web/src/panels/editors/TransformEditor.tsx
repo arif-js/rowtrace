@@ -81,7 +81,13 @@ export function TransformEditor({ step, patch }: { step: StepSpec; patch: Patch 
   const { doc } = useApp();
   const ops = useMemo(() => (Array.isArray(step.ops) ? step.ops : []) as AnyOp[], [step.ops]);
   const schema = useSchema(step.inputs[0]);
-  const setOps = (next: AnyOp[]) => patch((s) => ({ ...s, ops: next }));
+  // datasets used in joins must be inputs of the step too
+  const setOps = (next: AnyOp[]) =>
+    patch((s) => {
+      const joined = next.map((o) => o.join).filter((j): j is string => typeof j === 'string');
+      const inputs = [...s.inputs, ...joined.filter((j) => !s.inputs.includes(j))];
+      return { ...s, inputs, ops: next };
+    });
   const setOp = (i: number, op: AnyOp) => setOps(ops.map((o, n) => (n === i ? op : o)));
   const others = [
     ...Object.keys(doc!.datasets),

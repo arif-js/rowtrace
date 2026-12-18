@@ -54,7 +54,7 @@ export function Sidebar() {
         )}
         {doc.steps.map((s) => (
           <Row key={s.id} active={selected === s.id} onClick={() => select(s.id)}>
-            <span className="w-14 shrink-0 text-[10px] font-semibold uppercase text-slate-400">
+            <span className="w-[68px] shrink-0 truncate text-[10px] font-semibold uppercase text-slate-400">
               {s.type}
             </span>
             <span className="flex-1 truncate">{s.id}</span>

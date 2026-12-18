@@ -213,7 +213,7 @@ export const openaiProvider: LlmProviderDefinition = {
  */
 export const openaiCompatibleProvider: LlmProviderDefinition = {
   id: 'openai-compatible',
-  label: 'OpenAI compatible (Ollama, LM Studio, gateways)',
+  label: 'OpenAI compatible (Ollama and other local servers)',
   requiresApiKey: false,
   models: [],
   configFields: [{ key: 'base_url', label: 'Base URL', placeholder: 'http://localhost:11434/v1' }],

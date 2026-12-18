@@ -1,3 +1,4 @@
+import { registerPlugins } from '../plugins';
 import {
   CALL_COLUMNS,
   RUN_COLUMNS,
@@ -39,6 +40,7 @@ export class ProjectSession {
     this.root = projectRoot(id);
     this.store = new FileProjectStore(textAdapter(fs, this.root), '.rowtrace');
     this.registry = createDefaultRegistry();
+    registerPlugins(this.registry);
   }
 
   async readPipelineText(): Promise<string | null> {
