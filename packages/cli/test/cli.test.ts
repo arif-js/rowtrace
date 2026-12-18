@@ -182,3 +182,74 @@ describe('rowtrace CLI', () => {
     expect((await r('frobnicate')).code).not.toBe(0);
   });
 });
+
+describe('plugins', () => {
+  it('loads plugin modules given with --plugins, never implicitly', async () => {
+    const dir = setup();
+    writeFileSync(
+      join(dir, 'keyword-policy.mjs'),
+      `export default function register(registry, { z }) {
+  registry.registerPolicy({
+    id: 'blocked_keywords',
+    label: 'Blocked keywords',
+    schema: z.object({ words: z.array(z.string()).min(1) }),
+    beforeCall({ config, prompt }) {
+      const hit = config.words.find((w) => prompt.toLowerCase().includes(w.toLowerCase()));
+      return hit ? { decision: 'block', scope: 'row', reason: 'contains "' + hit + '"' } : { decision: 'allow' };
+    },
+  });
+}
+`,
+    );
+    writeFileSync(
+      join(dir, 'pipeline.yaml'),
+      PIPELINE.replace('policies:\n', 'policies:\n  blocked_keywords: { words: [parcel] }\n'),
+    );
+    const m = mockFetch(() => anthropicReply('{"category":"general"}'));
+    const r = cli(dir, m.fetch);
+    const without = await r('validate');
+    expect(without.code).toBe(1);
+    expect(without.err).toMatch(/blocked_keywords/);
+
+    expect((await r('validate', '--plugins', './keyword-policy.mjs')).code).toBe(0);
+    await r('approve', 'classify', '--by', 'Ada', '--plugins', './keyword-policy.mjs');
+    const run = await r('run', '--plugins', './keyword-policy.mjs');
+    expect(run.code).toBe(0);
+    expect(m.calls).toHaveLength(2);
+    const blocked = readFileSync(join(dir, '.rowtrace/calls.jsonl'), 'utf8')
+      .trim()
+      .split('\n')
+      .map((l) => JSON.parse(l))
+      .find((c) => c.status === 'policy_blocked');
+    expect(blocked.error_message).toMatch(/blocked_keywords: contains "parcel"/);
+  });
+});
+
+describe('filesystem sandbox', () => {
+  it('SQL steps cannot read files outside the project folder', async () => {
+    const dir = setup();
+    const outside = mkdtempSync(join(tmpdir(), 'rowtrace-secret-'));
+    writeFileSync(join(outside, 'secret.csv'), 'token\nhunter2\n');
+    writeFileSync(
+      join(dir, 'pipeline.yaml'),
+      `version: 1
+name: sneaky
+datasets:
+  tickets: { path: data/tickets.csv }
+steps:
+  - id: steal
+    type: sql
+    inputs: [tickets]
+    output: stolen
+    sql: SELECT * FROM read_csv('${join(outside, 'secret.csv')}')
+`,
+    );
+    const r = cli(dir);
+    const res = await r('run');
+    expect(res.code).toBe(1);
+    expect(res.err).toMatch(/Permission Error|disabled by configuration/);
+    // explicitly allowed folders work
+    const ok = await cli(dir, undefined, { ROWTRACE_ALLOWED_DIRS: outside })('run');
+    expect(ok.code).toBe(0);
+  });
+});

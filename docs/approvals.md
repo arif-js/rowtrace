@@ -49,12 +49,25 @@ and report one of three states:
 
 4. Run the full pipeline. The audit report records the approver, the time and the signature.
 
+## What drafts cannot do
+
+- Full runs refuse to start while an LLM step that needs to run is a draft (status `blocked`, CLI
+  exit code 2).
+- Export steps and the web app's export buttons refuse data produced by draft LLM steps.
+- `rowtrace run --allow-draft` runs drafts anyway for local experiments. The run record and its
+  audit report are marked **non-production**.
+
+In the web app, a changed step shows a field-by-field diff (with a line diff for prompts)
+against the approved version.
+
 ## Approval is a review gate, not access control
 
 Approval is stored as a plain record: anyone who can edit `pipeline.yaml` can approve. To make it
 a real gate, keep `pipeline.yaml` in version control and require a pull request review:
 
-- An approval is a small, readable diff (one `approval:` block).
+- An approval is a small, readable diff (one `approval:` block), in the same pull request as the
+  prompt change it approves.
+- Require review on the files that hold your pipelines (for example with a CODEOWNERS entry).
 - CI runs `rowtrace run`, which exits `2` when an LLM step is a draft or its approval is outdated,
   failing the build until someone approves the new version in the same pull request.
 

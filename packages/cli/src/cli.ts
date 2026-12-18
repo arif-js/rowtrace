@@ -1,6 +1,8 @@
 import { Command, CommanderError, Option } from 'commander';
 import { errorMessage, ROWTRACE_VERSION } from '@rowtrace/core';
 import { CliProject, type CliEnv } from './project.js';
+import { loadRegistry, pluginList } from './plugins.js';
+import { allowedDirs } from './project.js';
 import { validateCommand } from './commands/validate.js';
 import { planCommand } from './commands/plan.js';
 import { runCommand } from './commands/run.js';
@@ -14,6 +16,8 @@ Environment:
   ROWTRACE_OPENAI_COMPATIBLE_BASE_URL   base URL for openai-compatible (default http://localhost:11434/v1)
   ROWTRACE_OPENAI_COMPATIBLE_API_KEY    optional key for openai-compatible
   ROWTRACE_APPROVER                     default name for "rowtrace approve"
+  ROWTRACE_PLUGINS                      plugin modules to load, comma separated
+  ROWTRACE_ALLOWED_DIRS                 extra folders SQL and sources may read (default: project folder only)
 
 Keys are read from the environment only and are never written to .rowtrace/, exports or logs.
 `;
@@ -21,8 +25,15 @@ Keys are read from the environment only and are never written to .rowtrace/, exp
 /** Runs the CLI and returns the exit code. Everything outside comes in through `env`. */
 export async function main(argv: string[], env: CliEnv): Promise<number> {
   let code = 0;
-  const withProject = async (file: string | undefined, fn: (p: CliProject) => Promise<number>) => {
-    const project = new CliProject(file, env.cwd);
+  const registryFor = (o: { plugins?: string[] }) =>
+    loadRegistry(pluginList(o.plugins, env.env), env.cwd);
+  const withProject = async (
+    file: string | undefined,
+    o: { plugins?: string[] },
+    fn: (p: CliProject) => Promise<number>,
+  ) => {
+    const project = new CliProject(file, env.cwd, await registryFor(o));
+    project.extraDirs = allowedDirs(env.env);
     try {
       code = await fn(project);
     } finally {
@@ -43,8 +54,8 @@ export async function main(argv: string[], env: CliEnv): Promise<number> {
     .description('check pipeline.yaml for errors')
     .argument('[pipeline]', 'pipeline file or folder', 'pipeline.yaml')
     .option('--no-data', 'skip column checks against the data files')
-    .action(async (file: string, o: { data?: boolean }) => {
-      code = await validateCommand(file, env, o);
+    .action(async (file: string, o: { data?: boolean; plugins?: string[] }) => {
+      code = await validateCommand(file, env, { ...o, registry: await registryFor(o) });
     });
 
   program
@@ -52,8 +63,8 @@ export async function main(argv: string[], env: CliEnv): Promise<number> {
     .description('show which steps are stale, why, and the estimated LLM cost')
     .argument('[pipeline]', 'pipeline file or folder', 'pipeline.yaml')
     .option('--allow-draft', 'treat draft LLM steps as runnable')
-    .action(async (file: string, o: { allowDraft?: boolean }) =>
-      withProject(file, (p) => planCommand(p, env, o)),
+    .action(async (file: string, o: { allowDraft?: boolean; plugins?: string[] }) =>
+      withProject(file, o, (p) => planCommand(p, env, o)),
     );
 
   program
@@ -71,7 +82,7 @@ export async function main(argv: string[], env: CliEnv): Promise<number> {
       'folder for export files and the audit report (default: exports/ next to pipeline.yaml)',
     )
     .option('-q, --quiet', 'only print the summary')
-    .action(async (file: string, o) => withProject(file, (p) => runCommand(p, env, o)));
+    .action(async (file: string, o) => withProject(file, o, (p) => runCommand(p, env, o)));
 
   program
     .command('approve')
@@ -80,8 +91,9 @@ export async function main(argv: string[], env: CliEnv): Promise<number> {
     .argument('[pipeline]', 'pipeline file or folder', 'pipeline.yaml')
     .option('--by <name>', 'approver name')
     .option('--note <text>', 'approval note')
-    .action(async (stepId: string, file: string, o: { by?: string; note?: string }) =>
-      withProject(file, (p) => approveCommand(p, env, stepId, o)),
+    .action(
+      async (stepId: string, file: string, o: { by?: string; note?: string; plugins?: string[] }) =>
+        withProject(file, o, (p) => approveCommand(p, env, stepId, o)),
     );
 
   program
@@ -96,8 +108,18 @@ export async function main(argv: string[], env: CliEnv): Promise<number> {
         .default('both'),
     )
     .action(
-      async (runId: string | undefined, o: { pipeline: string; out?: string; format: string }) =>
-        withProject(o.pipeline, (p) => reportCommand(p, env, runId, o)),
+      async (
+        runId: string | undefined,
+        o: { pipeline: string; out?: string; format: string; plugins?: string[] },
+      ) => withProject(o.pipeline, o, (p) => reportCommand(p, env, runId, o)),
+    );
+
+  // every command accepts --plugins
+  for (const cmd of program.commands)
+    cmd.option(
+      '--plugins <module>',
+      'plugin module to load (repeatable; also ROWTRACE_PLUGINS, comma separated)',
+      (v: string, prev: string[] = []) => [...prev, v],
     );
 
   try {

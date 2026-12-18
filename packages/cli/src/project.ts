@@ -1,6 +1,6 @@
 import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { mkdir, writeFile } from 'node:fs/promises';
-import { dirname, isAbsolute, join, resolve } from 'node:path';
+import { delimiter, dirname, isAbsolute, join, resolve } from 'node:path';
 import {
   createDefaultRegistry,
   FileProjectStore,
@@ -40,6 +40,15 @@ export function envKeys(env: CliEnv['env']) {
   };
 }
 
+/** Extra readable directories from ROWTRACE_ALLOWED_DIRS (comma or platform path delimiter separated). */
+export function allowedDirs(env: CliEnv['env']): string[] {
+  return (env.ROWTRACE_ALLOWED_DIRS ?? '')
+    .split(new RegExp(`[,${delimiter === ';' ? ';' : ':'}]`))
+    .map((d) => d.trim())
+    .filter(Boolean)
+    .map((d) => resolve(d));
+}
+
 export class CliProject {
   readonly root: string;
   readonly pipelinePath: string;
@@ -49,6 +58,8 @@ export class CliProject {
   private _engine: NodeEngine | null = null;
   pipeline!: Pipeline;
   text!: string;
+  /** Directories outside the project that SQL and sources may read (ROWTRACE_ALLOWED_DIRS). */
+  extraDirs: string[] = [];
 
   static locate(pipelineFile: string | undefined, cwd: string): string {
     let p = resolve(cwd, pipelineFile ?? 'pipeline.yaml');
@@ -76,7 +87,9 @@ export class CliProject {
   get engine(): NodeEngine {
     if (!this._engine) {
       this.ensureStateDir();
-      this._engine = new NodeEngine(join(this.stateDir, 'tables.duckdb'));
+      this._engine = new NodeEngine(join(this.stateDir, 'tables.duckdb'), {
+        allowedDirectories: [this.root, ...this.extraDirs],
+      });
     }
     return this._engine;
   }

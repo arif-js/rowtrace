@@ -208,12 +208,12 @@ export const openaiProvider: LlmProviderDefinition = {
 };
 
 /**
- * Any OpenAI compatible chat completions endpoint: Ollama, LM Studio, OpenRouter, Groq or a
+ * Any OpenAI compatible chat completions endpoint: a local model server such as Ollama, or a
  * self hosted gateway. Ollama needs OLLAMA_ORIGINS set to allow calls from the browser.
  */
 export const openaiCompatibleProvider: LlmProviderDefinition = {
   id: 'openai-compatible',
-  label: 'OpenAI compatible (Ollama, LM Studio, gateways)',
+  label: 'OpenAI compatible (Ollama and other local servers)',
   requiresApiKey: false,
   models: [],
   configFields: [{ key: 'base_url', label: 'Base URL', placeholder: 'http://localhost:11434/v1' }],

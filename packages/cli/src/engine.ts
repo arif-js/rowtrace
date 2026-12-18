@@ -1,12 +1,13 @@
-import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { mkdtempSync, readFileSync, realpathSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { join } from 'node:path';
+import { join, sep } from 'node:path';
 import { DuckDBInstance, type DuckDBConnection, type DuckDBValue } from '@duckdb/node-api';
 import {
   createTableSql,
   exportFileSql,
   insertSql,
   quoteIdent,
+  quoteLiteral,
   readFileSql,
   RowtraceError,
   type ColumnInfo,
@@ -46,10 +47,35 @@ export class NodeEngine implements Engine {
   private tmp: string | null = null;
   private counter = 0;
 
-  constructor(path = ':memory:') {
+  /**
+   * @param path DuckDB database file, or ':memory:'
+   * @param sandbox when given, DuckDB may only touch files under these directories (plus its own
+   *   temp folder), and the setting is locked so pipeline SQL cannot change it. The CLI passes the
+   *   project folder so a shared pipeline.yaml cannot read files elsewhere on the machine.
+   */
+  constructor(path = ':memory:', sandbox?: { allowedDirectories: string[] }) {
     this.conn = DuckDBInstance.create(path, {
       autoinstall_known_extensions: 'false',
-    }).then((db) => db.connect());
+    }).then(async (db) => {
+      const c = await db.connect();
+      if (sandbox) {
+        const tmp = this.tmpDir();
+        // both the given and the resolved form, since paths may pass through symlinks
+        const all = [...sandbox.allowedDirectories, tmp].flatMap((d) => {
+          try {
+            return [d, realpathSync(d)];
+          } catch {
+            return [d];
+          }
+        });
+        const dirs = [...new Set(all)].map((d) => quoteLiteral(d.endsWith(sep) ? d : d + sep));
+        await c.run(`SET temp_directory = ${quoteLiteral(join(tmp, 'spill'))}`);
+        await c.run(`SET allowed_directories = [${dirs.join(', ')}]`);
+        await c.run('SET enable_external_access = false');
+        await c.run('SET lock_configuration = true');
+      }
+      return c;
+    });
   }
 
   private tmpDir() {
