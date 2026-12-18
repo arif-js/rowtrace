@@ -2,7 +2,7 @@
 
 > Working state for agents. Read at the start of every session, update before you finish (session protocol: `../../../../AGENTS.md`). Lifecycle and deployment facts (track, live URL, host, published version) live in `../../../STATUS.md`, row **rowtrace**. Durable rules live in `AGENTS.md`.
 
-_Last updated: 2026-12-18 by Claude (Claude Code)_
+_Last updated: 2026-12-18 by Copilot_
 
 ## Snapshot
 
@@ -25,8 +25,6 @@ _Last updated: 2026-12-18 by Claude (Claude Code)_
 
 - [!] Review the open Dependabot PRs (#6–#10). Tailwind 4 and vitest 5 are major upgrades and
   will likely need code changes.
-- [!] `@rowtrace/core` is not on npm (only `rowtrace@0.1.0`, the bundled build). Decide whether to
-  publish the scoped package. `AGENTS.md` §1 still says the CLI is not on npm.
 
 ## Next up
 
@@ -38,6 +36,17 @@ _Last updated: 2026-12-18 by Claude (Claude Code)_
   elsewhere need `ROWTRACE_ALLOWED_DIRS` (in CHANGELOG under Unreleased).
 
 ## Session log
+
+### 2026-12-18 · Copilot · Rowtrace checklist quick check
+
+- Changed: removed the stale `@rowtrace/core` decision from Waiting on Arif; the package is confirmed
+  unpublished and the CLI package is live.
+- Verified: `main` is clean and synced with `origin/main`; `pnpm install`, lint, format:check,
+  build, typecheck and tests pass. npm reports `rowtrace@0.1.0`; `@rowtrace/core` returns 404.
+  GitHub variable `ROWTRACE_PUBLISH_CORE=false`; Dependabot PRs #6–#10 remain open; the
+  `ccr-3171e522-04lud7` branch still exists.
+- Follow ups: verify the npm Trusted Publisher setting in npmjs.com, handle Dependabot PRs #6–#10,
+  and delete the old branch after Arif confirms.
 
 ### 2026-12-18 · Claude (Claude Code) · Merge M6 work into main
 
