@@ -31,6 +31,20 @@ The repository is a pnpm workspace:
 Logic that both the web app and the CLI need belongs in `core`, which has no Node or browser
 dependencies.
 
+## Ground rules
+
+These are promises rowtrace makes to its users; changes that break them will not be merged.
+
+- **No server, telemetry, analytics or paid service dependency.** The web app must keep working
+  as static files.
+- **No secrets in logs, exports or project files.** API keys live in browser storage or
+  environment variables only. Add a test when you touch anything that writes logs or exports.
+- **Same engine everywhere.** The web app and the CLI must produce identical outputs.
+- **Determinism.** The same inputs and definitions give the same outputs, row order included.
+
+When a design choice is not obvious, pick the simpler option and record it in
+[docs/decisions.md](docs/decisions.md).
+
 ## Before opening a pull request
 
 Run what CI runs:
@@ -51,6 +65,12 @@ pnpm --filter @rowtrace/web e2e
   a line to [CHANGELOG.md](CHANGELOG.md) under _Unreleased_.
 - If a change affects step hashes or approval signatures, call it out in the PR description:
   it makes existing caches stale or approvals invalid for users.
+
+## Plugins
+
+New step types, providers, policies and sources can usually live outside this repository as
+plugins (see [docs/plugins.md](docs/plugins.md)). Built-in additions should be broadly useful
+and work in both the browser and the CLI.
 
 ## Regenerating the demo
 

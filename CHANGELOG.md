@@ -6,6 +6,21 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- CLI plugins: load step types, providers, policies and sources with `--plugins` or
+  `ROWTRACE_PLUGINS`. Plugins are never loaded from a project folder.
+- Web plugin hook (`packages/web/src/plugins.ts`) for self-hosted builds.
+- Docs: getting started, pipeline spec, LLM steps, policies, lineage, plugins and the security
+  model; a README for the demo project.
+
+### Changed
+
+- **Security:** the CLI runs pipeline SQL in a DuckDB sandbox. SQL can only read files in the
+  project folder and in `ROWTRACE_ALLOWED_DIRS`, has no network access and cannot change DuckDB
+  settings. Pipelines that read files outside the project folder need `ROWTRACE_ALLOWED_DIRS`.
+- Transform steps add datasets used in joins to the step's inputs automatically.
+
 ## [0.1.0]
 
 First public release.

@@ -63,3 +63,42 @@ File System or IndexedDB. Current Chrome, Edge, Firefox and Safari provide all o
 persistent storage the app runs in memory and warns that projects are lost on reload.
 
 Single-page routing is hash-based (`#demo`), so the static host needs no rewrite rules.
+
+## Serving
+
+Any server that serves static files works. Two details:
+
+- Serve `.wasm` files as `application/wasm` (most servers do).
+- The Origin Private File System needs a secure context: HTTPS, or `http://localhost`. On plain
+  HTTP over a network the app falls back to IndexedDB.
+
+```bash
+# quick local check
+pnpm --filter @rowtrace/web exec vite preview --port 8080
+# or any static server
+python3 -m http.server -d packages/web/dist 8080
+```
+
+## Behind a VPN or air-gapped
+
+Nothing in the app calls out except the LLM providers you configure (and DuckDB's extension
+repository if the build could not bundle the extensions). In a closed network, copy
+`packages/web/public/duckdb-extensions/` from a build that had network access, and point the
+`openai-compatible` provider at a model server or gateway inside the network in **Settings**.
+Data and keys then stay between the user's browser and that server.
+
+## Local models
+
+Any server with an OpenAI-compatible `/chat/completions` endpoint works with the
+`openai-compatible` provider. For Ollama:
+
+```bash
+OLLAMA_ORIGINS="https://arif-js.github.io" ollama serve   # or your self-hosted origin
+```
+
+`OLLAMA_ORIGINS` lets the page's origin call the local server from the browser (CORS). Then set
+the base URL to `http://localhost:11434/v1` in Settings and use a model name such as `llama3.1`
+in the step. The default Content Security Policy allows `http://localhost:*` and
+`http://127.0.0.1:*`. Local model prices show as unknown.
+
+For the CLI, set `ROWTRACE_OPENAI_COMPATIBLE_BASE_URL`; no CORS setting is needed there.

@@ -65,17 +65,29 @@ argument picks the most recent run. `--format html|json|both|stdout` (default `b
 
 ## Environment variables
 
-| Variable                                                  |                                                                        |
-| --------------------------------------------------------- | ---------------------------------------------------------------------- |
-| `ANTHROPIC_API_KEY`                                       | key for the `anthropic` provider                                       |
-| `OPENAI_API_KEY`                                          | key for the `openai` provider                                          |
-| `ROWTRACE_OPENAI_COMPATIBLE_BASE_URL`                     | base URL for `openai-compatible` (default `http://localhost:11434/v1`) |
-| `ROWTRACE_OPENAI_COMPATIBLE_API_KEY`                      | optional key for `openai-compatible`                                   |
-| `ROWTRACE_ANTHROPIC_BASE_URL`, `ROWTRACE_OPENAI_BASE_URL` | optional base URL overrides                                            |
-| `ROWTRACE_APPROVER`                                       | default `--by` for `approve`                                           |
+| Variable                                                  |                                                                          |
+| --------------------------------------------------------- | ------------------------------------------------------------------------ |
+| `ANTHROPIC_API_KEY`                                       | key for the `anthropic` provider                                         |
+| `OPENAI_API_KEY`                                          | key for the `openai` provider                                            |
+| `ROWTRACE_OPENAI_COMPATIBLE_BASE_URL`                     | base URL for `openai-compatible` (default `http://localhost:11434/v1`)   |
+| `ROWTRACE_OPENAI_COMPATIBLE_API_KEY`                      | optional key for `openai-compatible`                                     |
+| `ROWTRACE_ANTHROPIC_BASE_URL`, `ROWTRACE_OPENAI_BASE_URL` | optional base URL overrides                                              |
+| `ROWTRACE_APPROVER`                                       | default `--by` for `approve`                                             |
+| `ROWTRACE_PLUGINS`                                        | comma-separated plugin modules, added to `--plugins`                     |
+| `ROWTRACE_ALLOWED_DIRS`                                   | extra directories SQL may read (separated by `,` or `:`; `;` on Windows) |
 
 Keys are only read from the environment. They are never written to `.rowtrace/`, exports, the
 call log or audit reports.
+
+## Plugins
+
+Every command accepts `--plugins <modules...>` (or `ROWTRACE_PLUGINS`). Plugins are never loaded
+automatically from a project. See [plugins](plugins.md).
+
+## File access
+
+SQL runs in a sandbox: it can read files in the project folder and in `ROWTRACE_ALLOWED_DIRS`,
+and nothing else (no other paths, URLs or extension installs). See [security](security.md).
 
 ## The `.rowtrace/` folder
 

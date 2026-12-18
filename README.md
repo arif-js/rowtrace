@@ -108,9 +108,16 @@ free and reproducible, and a fully cached project runs with no API key at all.
 
 ## Documentation
 
-- [docs/cli.md](docs/cli.md) &mdash; commands, flags, exit codes, environment variables
+- [docs/getting-started.md](docs/getting-started.md) &mdash; a first pipeline in the browser and the CLI
+- [docs/spec.md](docs/spec.md) &mdash; `pipeline.yaml` reference
+- [docs/llm-steps.md](docs/llm-steps.md) &mdash; prompts, structured output, caching, retries, previews
+- [docs/policies.md](docs/policies.md) &mdash; PII masking, budgets, model allowlist, row limits
 - [docs/approvals.md](docs/approvals.md) &mdash; how approval works and how to make it a review gate
-- [docs/self-hosting.md](docs/self-hosting.md) &mdash; static hosting, DuckDB extensions, base paths
+- [docs/lineage.md](docs/lineage.md) &mdash; column lineage through SQL, transforms and LLM steps
+- [docs/cli.md](docs/cli.md) &mdash; commands, flags, exit codes, environment variables
+- [docs/self-hosting.md](docs/self-hosting.md) &mdash; static hosting, DuckDB extensions, base paths, local models
+- [docs/plugins.md](docs/plugins.md) &mdash; custom step types, providers, policies and sources
+- [docs/security.md](docs/security.md) &mdash; the security model and its limits
 - [docs/decisions.md](docs/decisions.md) &mdash; design decisions and the reasons for them
 - [docs/examples/rowtrace-ci.yml](docs/examples/rowtrace-ci.yml) &mdash; GitHub Actions workflow that
   validates, plans and runs a pipeline, and fails on unapproved steps

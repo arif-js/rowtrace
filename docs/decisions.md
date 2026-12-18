@@ -77,3 +77,10 @@ Short notes on non-obvious design choices and the reasons for them. Newest last.
     allows any `https:` origin and localhost because the OpenAI-compatible provider can point at
     any endpoint. The e2e suite fails on any CSP violation, so the policy can't silently break
     the app.
+22. **The CLI runs pipeline SQL in a DuckDB sandbox.** Projects are shared, so their SQL is
+    untrusted. External access is off, readable directories are limited to the project folder
+    plus `ROWTRACE_ALLOWED_DIRS`, and the configuration is locked. This is simpler and stricter
+    than trying to vet SQL for file functions.
+23. **Plugins load only when named.** The CLI loads modules given with `--plugins` or
+    `ROWTRACE_PLUGINS`; the web app only plugins compiled into its build. A project file can never
+    cause code to be loaded, so opening someone else's project is safe.

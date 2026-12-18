@@ -31,6 +31,10 @@ rowtrace's security promises are the ones worth testing:
 - **Governance gates**: a draft or changed LLM prompt cannot write final results without an
   approval whose signature matches the step; model allowlists, budgets and row limits are
   enforced before calls are made.
+- **CLI sandbox**: pipeline SQL run by the CLI cannot read or write files outside the project
+  folder and `ROWTRACE_ALLOWED_DIRS`, reach the network or change DuckDB settings.
+- **Plugins** are only loaded when named (`--plugins`, `ROWTRACE_PLUGINS`, or compiled into a
+  web build); a project file must never cause code to load.
 - **Script injection** in the web app (for example through imported data, pipeline YAML or the
   audit report) that could read keys from storage.
 
@@ -41,5 +45,6 @@ and the behaviour of third-party LLM providers themselves.
 
 - In the web app, keys are stored in `localStorage` by default. Choose **session only** in
   Settings to keep them in memory for the current tab instead.
+- See [docs/security.md](docs/security.md) for the full security model and its limits.
 - PII detection is pattern based (emails, phone numbers, credit card numbers). It is a safety net,
   not a guarantee; review what you send to a provider.
