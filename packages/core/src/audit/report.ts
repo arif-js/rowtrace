@@ -7,7 +7,7 @@ import { buildGraph } from '../graph/index.js';
 import { pipelineHash, stepDefinitionHash } from '../hash/index.js';
 import type { RunState } from '../planner/state.js';
 
-export const ROWTRACE_VERSION = '0.1.0';
+export const ROWTRACE_VERSION = '0.2.0';
 
 export interface AuditDataset {
   name: string;

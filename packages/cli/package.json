@@ -1,6 +1,6 @@
 {
   "name": "rowtrace",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Local-first data pipelines with governed LLM steps: every call logged, prompts versioned, changes approved.",
   "keywords": [
     "data-pipeline",
