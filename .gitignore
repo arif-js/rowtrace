@@ -13,3 +13,6 @@ playwright-report
 .env.*
 **/public/duckdb-extensions/
 .commandcode/
+
+# Private maintainer notes, never committed
+/STATUS.md

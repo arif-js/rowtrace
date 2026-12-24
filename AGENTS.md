@@ -1,7 +1,9 @@
 # AGENTS.md: rowtrace
 
 <!-- agent-protocol:start -->
+
 > **Maintainer notes.** If a `STATUS.md` file exists in this folder, read it before any change and update it before you finish. It holds private working notes and is not part of this repository: never commit it, and never copy from it into tracked files.
+
 <!-- agent-protocol:end -->
 
 This is the single source of agent instructions for every tool. `CLAUDE.md` and `GEMINI.md` only point here. Edit this file, never those.
